@@ -5,7 +5,7 @@ This repository contains a Python research desk. It reads SEC filings, runs the 
 ## Requirements
 
 - Windows, macOS, or Linux
-- Python 3.11 or newer
+- Python 3.13. Python 3.14 is not supported by the current CrewAI requirement.
 - Git
 - An API key that is authorized for Purdue GenAI Studio
 - A SEC User-Agent string with your name and email address
@@ -21,10 +21,10 @@ git clone https://github.com/anahane-24/Aditi_MSF.git
 cd Aditi_MSF
 ```
 
-Create and activate a virtual environment, then install the desk and page packages:
+Create a virtual environment with Python 3.13, then activate it. Use the command for your operating system:
 
 ```powershell
-python -m venv .venv
+py -3.13 -m venv .venv
 ```
 
 On Windows PowerShell:
@@ -36,6 +36,7 @@ On Windows PowerShell:
 On macOS or Linux:
 
 ```bash
+python3.13 -m venv .venv
 source .venv/bin/activate
 ```
 
@@ -63,6 +64,14 @@ git check-ignore .env
 ```
 
 The SEC User-Agent must identify the person or project and give a working contact email. Use your own details.
+
+Confirm that your local Purdue GenAI Studio API key can see the configured model:
+
+```bash
+python check_model_access.py
+```
+
+The command prints the model ID and whether the API key can see it. It does not print the key. If the check fails, correct `API_KEY` or `MODEL` in your local `.env` file before you start the desk.
 
 ## Start the local page
 
