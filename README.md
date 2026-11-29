@@ -2,6 +2,10 @@
 
 This repository contains a Python research desk. It reads SEC filings, runs the fixed agent workflow, builds a worksheet, and checks the report with evidence hooks. It also provides a local Streamlit page.
 
+**Team-owned work:** Three Checks owns the filing evidence hook and audit trail.
+
+**Join:** Our skill-team join is the pipeline: one command runs the SEC steps, fixed agent Flow, and worksheet in order through saved run files; the evidence hook is the guard that checks the team and worksheet outputs. No role calls the seeker or worksheet as a tool.
+
 ## Requirements
 
 - Windows, macOS, or Linux

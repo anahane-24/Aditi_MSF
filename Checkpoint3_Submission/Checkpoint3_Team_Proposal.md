@@ -22,7 +22,7 @@ flowchart TD
     K --> L[Verifier marks and saved report]
 ```
 
-The code fixes the order. The seeker passes a selected ticker to the seven SEC data steps. Those steps save filings and XBRL facts. The fixed CrewAI Flow writes the five-part report. The worksheet reads the saved facts and market close, then prints its formulas. The evidence hook checks the model report and worksheet. The Verifier checks filing meaning and saves marks. The hook and Verifier can refuse a report.
+Our skill-team join is the pipeline: one command runs the seven SEC data steps, the fixed CrewAI Flow, and the worksheet in order, using the timestamped run folder as the file contract. The worksheet reads saved facts and market data after the agent team. No role calls the seeker or worksheet as a tool. The evidence hook is the guard: it checks the agent report and worksheet outputs and can refuse unsupported claims. The Verifier checks filing meaning and saves marks.
 
 **Current implementation:** The public repository contains the seven SEC steps, fixed CrewAI Flow, Verifier, LSEG close reader, Streamlit page, EDGAR seeker, worksheet, evidence hook, and one-command pipeline. The original GOOGL and MSFT model outputs remain preserved and were refused by the evidence hook. Separate corrected reports were checked against saved SEC text, facts, and the worksheet. Each corrected report has 21/21 model-verifier marks correct, 21 evidence-hook passes, and a passing worksheet hook. The original refusals remain in their run folders. The team-authored valuation inputs agree on the course formula, rates, deciding number, and $10,000,000 client portfolio.
 
