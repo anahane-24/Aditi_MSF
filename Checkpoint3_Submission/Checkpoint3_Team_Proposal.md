@@ -61,3 +61,9 @@ The earlier Lab 09 practice companies were Google and Microsoft. The confirmed G
 This page contains the team name, a sequential desk diagram, the pipeline and guard join, team-owned work, each member's role, and the live record so far. The original GOOGL and MSFT practice reports were refused by their final evidence hooks; their separate corrected reports passed saved checks. The four fresh-clone attempts are recorded above and in the ready-check record. The ready check remains pending; no eligible live report is complete. PRs #3 through #8 are merged. The team has recorded Salesforce (CRM), with Aditi as primary runner and Mrunalini as backup, and DocuSign (DOCU), with Aditi as primary runner and Shachi as backup. These are plans, not completed live reports. The seeker evidence that uses LSEG data remains local; only data allowed by its terms may be shared. Brightspace upload remains to be confirmed.
 
 Course references: [Checkpoint 3 grading entry](https://cinderzhang.github.io/FIN67110-Fall2026/grading.html) · [Lab 09 instructions](https://cinderzhang.github.io/FIN67110-Fall2026/week-05/lab-09-prove-it-together.html)
+
+This is a learning exercise, not financial advice.
+
+AI assistance: OpenAI ChatGPT, Codex CLI, Purdue GenAI Studio (Qwen3-Coder), Google Antigravity, and Orca. I verified the sources myself; the judgments are mine.
+
+Any remaining errors are my own.
