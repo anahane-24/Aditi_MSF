@@ -59,6 +59,7 @@ Create a file named `.env` in the repository root. Put these lines in it and rep
 API_KEY=paste-your-authorized-Purdue-GenAI-key-here
 MODEL=qwen3-coder:latest
 SEC_USER_AGENT=Your Name your.email@example.edu
+PUBLIC_DEMO=true
 ```
 
 Do not send `.env` to anyone or commit it. The repository `.gitignore` excludes `.env`. Never put a real key in a README, report, issue, pull request, or screenshot. You can check that Git ignores it with:
@@ -68,6 +69,8 @@ git check-ignore .env
 ```
 
 The SEC User-Agent must identify the person or project and give a working contact email. Use your own details.
+
+The public demo uses SEC filings and facts. It does not request or save market-price data. The worksheet marks any price-dependent decision as `review required` until an eligible price is supplied.
 
 Confirm that your local Purdue GenAI Studio API key can see the configured model:
 
@@ -99,11 +102,11 @@ The command-line run does not replace a required page run. Use the page when the
 
 Each run writes a new, time-stamped folder under `data/`. The page shows the saved verified report path when the run succeeds. The final report is named `desk_final_report.md`. Run folders also contain source filings, facts, worksheet output, verifier marks, and hook marks.
 
-Do not edit saved filing texts, facts, verifier marks, or hook marks to force a pass. Keep API keys and licensed exports out of Git. The `data/` folders may contain generated run evidence; review each file before you add it to a public commit.
+Do not edit saved filing texts, facts, verifier marks, or hook marks to force a pass. Keep API keys, licensed exports, and generated `data/` run folders out of Git. The repository ignores `data/` because run folders can contain licensed or private outputs.
 
-## Optional LSEG close data
+## Local LSEG use
 
-The main desk requirements and `requirements-lseg.txt` use conflicting `httpx` constraints. Do not install both requirement files into the same environment. Use a separate environment for the LSEG desktop reader. If you use an approved LSEG export instead, set `LSEG_CLOSES_FILE` in `.env` to a CSV path outside this repository. Keep the export outside Git.
+Public demo mode is on by default. Keep it on for public runs. To use LSEG data on your own licensed account, set `PUBLIC_DEMO=false` in your private `.env` and configure `LSEG_APP_KEY` or `LSEG_CLOSES_FILE` locally. Keep the key and export outside Git. The main desk requirements and `requirements-lseg.txt` use conflicting `httpx` constraints. Do not install both requirement files into the same environment. Use a separate environment for the LSEG desktop reader.
 
 ## Ready check record
 

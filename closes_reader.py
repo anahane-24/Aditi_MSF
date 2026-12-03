@@ -188,6 +188,8 @@ def _lseg_history(ticker: str, start: date, end: date, app_key: str, suffix: str
 
 
 def get_last_close(ticker: str, filed: datetime, env: dict[str, str]) -> Close | None:
+    if public_demo_enabled(env):
+        return None
     export = env.get("LSEG_CLOSES_FILE", "").strip()
     if export:
         return _csv_close(_export_path(export), ticker, filed)
@@ -203,6 +205,8 @@ def get_last_close(ticker: str, filed: datetime, env: dict[str, str]) -> Close |
 
 def closes_between(ticker: str, start: str, end: str, env: dict[str, str]) -> list[Close]:
     """Return official daily closes in the inclusive date interval."""
+    if public_demo_enabled(env):
+        return []
     start_day, end_day = date.fromisoformat(start), date.fromisoformat(end)
     if end_day < start_day:
         raise ValueError("end date must be on or after start date")
@@ -232,6 +236,12 @@ def closes_between(ticker: str, start: str, end: str, env: dict[str, str]) -> li
         return _lseg_history(ticker.upper(), start_day, end_day, app_key, suffix)
     except Exception:
         return []
+
+
+def public_demo_enabled(env: dict[str, str]) -> bool:
+    """Disable licensed market data by default in public clones."""
+    value = env.get("PUBLIC_DEMO", "true").strip().lower()
+    return value not in {"0", "false", "no", "off"}
 
 
 def main() -> None:

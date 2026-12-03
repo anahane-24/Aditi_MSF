@@ -219,6 +219,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+# Generated SEC run artifacts may include local or licensed market data.
+/data/
+
 # Local licensed market data and generated screen evidence
 config/spinoff_evidence.json
 Checkpoint3_Submission/VSNT_Factor_Evidence.md

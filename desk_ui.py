@@ -77,7 +77,7 @@ def report_path_from_output(output: str) -> Path | None:
 st.set_page_config(page_title="SEC Equity Research Desk", page_icon="📊", layout="wide")
 st.title("SEC Equity Research Desk")
 st.write(
-    "Enter a company ticker or 'screen' and optional peer tickers. The desk reads the last close before the filing time. "
+    "Enter a company ticker or 'screen' and optional peer tickers. Public demo mode uses SEC filings without market-price data. "
     "It runs the agent team, worksheet, and evidence hook in a fixed order."
 )
 

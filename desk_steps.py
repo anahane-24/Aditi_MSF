@@ -36,6 +36,7 @@ def read_env(path: Path) -> dict[str, str]:
         "MODEL",
         "LSEG_APP_KEY",
         "LSEG_CLOSES_FILE",
+        "PUBLIC_DEMO",
     ):
         if os.environ.get(key, "").strip():
             values[key] = os.environ[key].strip()

@@ -305,7 +305,11 @@ def create_data_steps(state: TeamState) -> dict[str, Any]:
     except ValueError:
         filed_time = None
     env = desk_steps.read_env(BASE / ".env")
-    close = closes_reader.get_last_close(state["ticker"], filed_time, env) if filed_time else None
+    demo_mode = closes_reader.public_demo_enabled(env)
+    close = (
+        closes_reader.get_last_close(state["ticker"], filed_time, env)
+        if filed_time and not demo_mode else None
+    )
     price = close.value if close else None
     price_date = close.date if close else None
     price_source = close.source if close else "not available"
@@ -324,7 +328,11 @@ def create_data_steps(state: TeamState) -> dict[str, Any]:
         market_block += (f"P/E: price {close.value} / diluted EPS {eps} = {close.value / eps:.4f}\n"
                          if eps else "P/E: unavailable (no diluted EPS)\n")
     else:
-        market_block += "LSEG close: not available; the agent team continues without a market price.\n"
+        market_block += (
+            "Public demo mode: no market price source was used.\n"
+            if demo_mode else
+            "No market close was available; the agent team continues without a market price.\n"
+        )
     step_6 = re.search(r"\nSTEP 6\b", stdout)
     if step_6:
         stdout = stdout[:step_6.start()] + market_block + stdout[step_6.start():]
@@ -335,7 +343,7 @@ def create_data_steps(state: TeamState) -> dict[str, Any]:
         "filed_time_eastern": filed_text,
         "close": close.value if close else None,
         "close_date": close.date if close else None,
-        "source": close.source if close else "not available",
+        "source": close.source if close else "disabled by public demo mode" if demo_mode else "not available",
         "ric": close.ric if close else None,
     })
     facts = desk_app.read_json(run_dir / "facts.json")
