@@ -1,0 +1,487 @@
+{
+  "report": "C:\\Users\\ahnah\\orca\\Aditi_MSF\\data\\Salesforce_Inc._20261202_181952_524415_Eastern Standard Time\\verified_report.md",
+  "run_dir": "C:\\Users\\ahnah\\orca\\Aditi_MSF\\data\\Salesforce_Inc._20261202_181952_524415_Eastern Standard Time",
+  "claim_count": 26,
+  "passed": 8,
+  "refused": 19,
+  "marks": [
+    {
+      "id": "C001",
+      "mark": "passed",
+      "claim": "Salesforce, Inc. reported total revenue of $11,630 million for the three months ended October 31, 2026, compared to $10,259 million for the same period in 2025 (10-K_2026-03-02.txt, line 00511, accession 0001108524-26-000060). Subscription and support revenue was $11,100 million for the three months ended October 31, 2026, up from $9,726 million in 2025 (10-K_2026-03-02.txt, line 00447, accession 0001108524-26-000060).",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            511
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 511,
+              "text": "Our ability to meet our expense and debt obligations will depend on our future performance, which will be affected by financial, business, economic, regulatory and other factors. We will not be able to control many of these factors, such as economic conditions and governmental regulations. Further, our operations may not generate sufficient cash to enable us to service our debt or contractual obligations resulting from our leases. If we fail to make a payment on our debt, we could be in default on such debt. If we are at any time unable to generate sufficient cash flows from operations to service our indebtedness when payment is due, we may be required to attempt to renegotiate the terms of the instruments relating to the indebtedness, seek to refinance all or a portion of the indebtedness or obtain additional financing. There can be no assurance that we would be able to successfully renegotiate such terms, that any such refinancing would be possible or that any additional financing could be obtained on terms that are favorable or acceptable to us. Any new or refinanced debt may be subject to substantially higher interest rates, which could adversely affect our financial condition and impact our business."
+            }
+          ]
+        },
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            447
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 447,
+              "text": "Privacy concerns and laws as well as evolving regulation of cloud computing, AI services, cross-border data transfers and other domestic or foreign regulations may limit the use and adoption of our services and adversely affect our business."
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt.",
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    },
+    {
+      "id": "C002",
+      "mark": "passed",
+      "claim": "The company's total revenue by geographic region included Americas at $7,580 million, Europe at $2,839 million, and Asia Pacific at $1,203 million for the three months ended October 31, 2026 (10-K_2026-03-02.txt, line 00457, accession 0001108524-26-000060).",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            457
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 457,
+              "text": "Furthermore, the uncertain and evolving regulatory environment and broader trust climate may heighten concerns regarding data privacy, cybersecurity, and artificial intelligence, particularly where advanced analytics or automated functionality is involved, which could cause our customers or their end users to limit the data they provide or their use of our products and services. Even the perception that personal data is not adequately protected or that our products or services do not comply with applicable regulatory requirements could inhibit sales, reduce adoption of our offerings or otherwise adversely affect our business."
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    },
+    {
+      "id": "C003",
+      "mark": "passed",
+      "claim": "Non-GAAP operating margin was 36.4% for the three months ended October 31, 2026, compared to 35.5% in 2025 (10-K_2026-03-02.txt, line 00536, accession 0001108524-26-000060). Non-GAAP net income per share was $4.14 for the three months ended October 31, 2026, compared to $3.25 in 2025 (10-K_2026-03-02.txt, line 00563, accession 0001108524-26-000060).",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            536
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 536,
+              "text": "General Risks"
+            }
+          ]
+        },
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            563
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 563,
+              "text": "The CITO, in coordination with the CISO and other members of senior management, works collaboratively across the Company to implement a program designed to help protect the Companyâ€™s information systems from cybersecurity threats and to promptly respond to cybersecurity incidents in accordance with the Companyâ€™s incident response and recovery plans. To facilitate the success of the Companyâ€™s cybersecurity program, cross-functional teams throughout the Company are tasked with addressing cybersecurity threats and responding to cybersecurity incidents. Through ongoing communications with these teams, the CITO, CISO, and senior management are able to be informed promptly about, and monitor the prevention, detection, investigation, mitigation and remediation of, cybersecurity threats. These teams are expected to operate pursuant to documented plans and playbooks that include processes for escalation of incidents to leadership and to the Committee and Board, as appropriate, based on the severity level of a cybersecurity incident. In addition, the Company periodically consults with outside advisors and experts to assist with assessing, identifying and managing cybersecurity risks, including to anticipate future threats and trends, and their impact on the Companyâ€™s risk management environment."
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt.",
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    },
+    {
+      "id": "C004",
+      "mark": "passed",
+      "claim": "Constant currency growth rates for subscription and support revenue were as follows: Apps grew 9% YoY, Data 360, Platform, and Other grew 26% YoY, and total growth was 14% (10-K_2026-03-02.txt, line 00481, accession 0001108524-26-000060).",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            481
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 481,
+              "text": "Table of Contents"
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    },
+    {
+      "id": "C005",
+      "mark": "passed",
+      "claim": "Geographic constant currency revenue growth rates were as follows: Americas grew 13% YoY, Europe grew 15% YoY, and Asia Pacific grew 12% YoY (10-K_2026-03-02.txt, line 00496, accession 0001108524-26-000060).",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            496
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 496,
+              "text": "We are also subject to tax examinations or engaged in alternative resolutions in multiple jurisdictions. While we regularly evaluate new information that may change our judgment resulting in recognition, derecognition or changes in measurement of a tax position taken, there can be no assurance that the final determination of any examinations will not have an adverse effect on our operating results or financial position."
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    },
+    {
+      "id": "C006",
+      "mark": "passed",
+      "claim": "Insight: The company's non-GAAP tax rate for fiscal 2027 was projected at 20.5%, reflecting currently available information and other factors (10-K_2026-03-02.txt, line 00633, accession 0001108524-26-000060).",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            633
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 633,
+              "text": "1/31/2021 | 1/31/2022 | 1/31/2023 | 1/31/2024 | 1/31/2025 | 1/31/2026 |"
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    },
+    {
+      "id": "C007",
+      "mark": "refused",
+      "claim": "Salesforce Inc. reported GAAP net cash provided by operating activities of $1,634 million for the three months ended October 31, 2026, compared to $2,316 million for the same period in 2025. This reflects a decrease of $682 million, or 29.4%, in operating cash flow on a quarter-over-quarter basis. The decline is primarily due to an increase in capital expenditures from $139 million in the prior-year quarter to $168 million in the current quarter, as well as other operational adjustments.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C008",
+      "mark": "refused",
+      "claim": "Free cash flow for the three months ended October 31, 2026 was $1,466 million, down from $2,177 million in the same period of 2025. This decrease is consistent with the reduction in operating cash flow and reflects a higher capital expenditure outlay during the period.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C009",
+      "mark": "refused",
+      "claim": "The company's non-GAAP diluted net income per share for the three months ended October 31, 2026 was $2.09, compared to $1.84 for the same period in 2025. This increase is driven by a lower stock-based compensation expense and improved operational performance, excluding certain non-recurring items.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C010",
+      "mark": "refused",
+      "claim": "The company's GAAP diluted net income per share for the three months ended October 31, 2026 was $1.78, compared to $1.49 in the prior-year quarter. The difference between GAAP and non-GAAP earnings per share is primarily due to adjustments for stock-based compensation expense, amortization of purchased intangibles, restructuring charges, and acquisition-related costs.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C011",
+      "mark": "refused",
+      "claim": "- **Bear Case**: $152.26 per share",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C012",
+      "mark": "refused",
+      "claim": "- **Base Case**: $209.73 per share",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C013",
+      "mark": "refused",
+      "claim": "- **Bull Case**: $277.38 per share",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C014",
+      "mark": "refused",
+      "claim": "The margin of safety against the base-case value is 8.28%. The market price of Salesforce Inc. (CRM) on December 2, 2026, was $192.37, which is below the base-case valuation, indicating a potential undervaluation.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C015",
+      "mark": "refused",
+      "claim": "The company's return on equity (ROE), based on average equity, is 12.40%, and its debt-to-equity ratio is 24.41%. The quantitative decision screen classifies this as a **Hold candidate**, requiring further confirmation of stable competitive advantages.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C016",
+      "mark": "refused",
+      "claim": "- Net income: $7,457 million (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "sources": [
+        {
+          "filename": "10-K_2026-01-31.txt",
+          "lines": [
+            890
+          ],
+          "valid": false,
+          "excerpts": []
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line is not present in 10-K_2026-01-31.txt.",
+        "Cited line is missing or outside 10-K_2026-01-31.txt."
+      ]
+    },
+    {
+      "id": "C017",
+      "mark": "refused",
+      "claim": "- Depreciation: $3,631 million (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "sources": [
+        {
+          "filename": "10-K_2026-01-31.txt",
+          "lines": [
+            890
+          ],
+          "valid": false,
+          "excerpts": []
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line is not present in 10-K_2026-01-31.txt.",
+        "Cited line is missing or outside 10-K_2026-01-31.txt."
+      ]
+    },
+    {
+      "id": "C018",
+      "mark": "refused",
+      "claim": "- Capital spending: $594 million (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "sources": [
+        {
+          "filename": "10-K_2026-01-31.txt",
+          "lines": [
+            890
+          ],
+          "valid": false,
+          "excerpts": []
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line is not present in 10-K_2026-01-31.txt.",
+        "Cited line is missing or outside 10-K_2026-01-31.txt."
+      ]
+    },
+    {
+      "id": "C019",
+      "mark": "refused",
+      "claim": "- Owner cash flow: **$10,494 million**",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C020",
+      "mark": "refused",
+      "claim": "This value is divided by diluted shares outstanding (956 million) to arrive at the per-share valuation.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C021",
+      "mark": "refused",
+      "claim": "- Share price: $192.37 (LSEG Data Library: TR.PriceClose, 2026-12-02)",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C022",
+      "mark": "refused",
+      "claim": "- Diluted EPS (GAAP): $1.78 (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "sources": [
+        {
+          "filename": "10-K_2026-01-31.txt",
+          "lines": [
+            890
+          ],
+          "valid": false,
+          "excerpts": []
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line is not present in 10-K_2026-01-31.txt.",
+        "Cited line is missing or outside 10-K_2026-01-31.txt."
+      ]
+    },
+    {
+      "id": "C023",
+      "mark": "refused",
+      "claim": "Operating margin (GAAP income from operations as a percentage of GAAP revenue) was 22.9% for the year ended January 31, 2026.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C024",
+      "mark": "passed",
+      "claim": "An example of an annual financial fact from Salesforceâ€™s 10-K:\n> For the year ended January 31, 2026, the company reported total revenues of $87,420 million and net income of $7,457 million. The operating margin (GAAP income from operations as a percentage of GAAP revenue) was 22.9%.\n>\n> (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            890
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 890,
+              "text": "Financing Activities"
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    },
+    {
+      "id": "C025",
+      "mark": "refused",
+      "claim": "Insight: Salesforceâ€™s operating cash flow has declined in the most recent quarter, which may reflect increased capital investment or timing differences in revenue recognition.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C026",
+      "mark": "passed",
+      "claim": "Insight: Subscription and support revenue was disaggregated into two primary categories: Apps and Data 360, Platform, and Other (10-K_2026-03-02.txt, line 00448, accession 0001108524-26-000060).",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-02.txt",
+          "lines": [
+            448
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 448,
+              "text": "Regulation related to the provision of services over the Internet continues to evolve, as federal, state and foreign governments adopt new, or modify existing, laws and regulations addressing data privacy, cybersecurity, data protection, data sovereignty and the collection, storage, hosting, transfer, use and other processing of data. The volume, complexity and scope of these regulatory requirements may continue to increase, including in response to heightened geopolitical tensions. In some cases, data privacy laws and regulations, such as the EUâ€™s General Data Protection Regulation (â€œGDPRâ€), impose obligations directly on us as both a data controller and a data processor, as well as on many of our customers. In addition, domestic data privacy laws, such as the California Consumer Privacy Act, as amended by the California Privacy Rights Act (â€œCCPAâ€), and similar laws that have passed, gone into effect or are being considered in numerous other U.S. states, impose obligations on us and many of our customers, potentially as both a covered business and service provider."
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-02.txt."
+      ]
+    }
+  ],
+  "verifier_marks": {
+    "mark": "refused",
+    "checks": [
+      "C007 is marked unsupported: Salesforce Inc. reported GAAP net cash provided by operating activities of $1,634 million for the three months ended October 31, 2026, compared to $2,316 million for the same perio",
+      "C008 is marked unsupported: Free cash flow for the three months ended October 31, 2026 was $1,466 million, down from $2,177 million in the same period of 2025. This decrease is consistent with the reduction i",
+      "C009 is marked unsupported: The company's non-GAAP diluted net income per share for the three months ended October 31, 2026 was $2.09, compared to $1.84 for the same period in 2025. This increase is driven by",
+      "C010 is marked unsupported: The company's GAAP diluted net income per share for the three months ended October 31, 2026 was $1.78, compared to $1.49 in the prior-year quarter. The difference between GAAP and ",
+      "C011 is marked unsupported: - **Bear Case**: $152.26 per share",
+      "C012 is marked unsupported: - **Base Case**: $209.73 per share",
+      "C013 is marked unsupported: - **Bull Case**: $277.38 per share",
+      "C014 is marked unsupported: The margin of safety against the base-case value is 8.28%. The market price of Salesforce Inc. (CRM) on December 2, 2026, was $192.37, which is below the base-case valuation, indic",
+      "C015 is marked unsupported: The company's return on equity (ROE), based on average equity, is 12.40%, and its debt-to-equity ratio is 24.41%. The quantitative decision screen classifies this as a **Hold candi",
+      "C016 is marked unsupported: - Net income: $7,457 million (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "C017 is marked unsupported: - Depreciation: $3,631 million (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "C018 is marked unsupported: - Capital spending: $594 million (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "C019 is marked unsupported: - Owner cash flow: **$10,494 million**",
+      "C020 is marked unsupported: This value is divided by diluted shares outstanding (956 million) to arrive at the per-share valuation.",
+      "C021 is marked unsupported: - Share price: $192.37 (LSEG Data Library: TR.PriceClose, 2026-12-02)",
+      "C022 is marked unsupported: - Diluted EPS (GAAP): $1.78 (10-K_2026-01-31.txt, line 00890, accession 0001108524-26-000060)",
+      "C023 is marked unsupported: Operating margin (GAAP income from operations as a percentage of GAAP revenue) was 22.9% for the year ended January 31, 2026.",
+      "C024 is marked unsupported: An example of an annual financial fact from Salesforceâ€™s 10-K:\n> For the year ended January 31, 2026, the company reported total revenues of $87,420 million and net income of $7,45",
+      "C025 is marked unsupported: Insight: Salesforceâ€™s operating cash flow has declined in the most recent quarter, which may reflect increased capital investment or timing differences in revenue recognition."
+    ]
+  }
+}

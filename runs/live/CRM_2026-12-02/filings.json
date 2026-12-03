@@ -1,0 +1,51 @@
+{
+  "8-K": {
+    "form": "8-K",
+    "date": "2026-12-02",
+    "report_date": "2026-12-02",
+    "accession": "0001108524-26-000258",
+    "accession_nodash": "000110852426000258",
+    "primary_document": "crm-20261202.htm",
+    "primary_description": "8-K",
+    "accepted_datetime": "2026-12-02T21:06:37.000Z",
+    "cik": "0001108524",
+    "accepted": "2026-12-02 16:06:37 (SEC filing page local time)"
+  },
+  "10-Q": {
+    "form": "10-Q",
+    "date": "2026-08-27",
+    "report_date": "2026-07-31",
+    "accession": "0001108524-26-000190",
+    "accession_nodash": "000110852426000190",
+    "primary_document": "crm-20260731.htm",
+    "primary_description": "10-Q",
+    "accepted_datetime": "2026-08-26T22:54:46.000Z",
+    "cik": "0001108524",
+    "accepted": "2026-08-26 18:54:46 (SEC filing page local time)"
+  },
+  "10-K": {
+    "form": "10-K",
+    "date": "2026-03-02",
+    "report_date": "2026-01-31",
+    "accession": "0001108524-26-000060",
+    "accession_nodash": "000110852426000060",
+    "primary_document": "crm-20260131.htm",
+    "primary_description": "10-K",
+    "accepted_datetime": "2026-03-02T21:24:59.000Z",
+    "cik": "0001108524",
+    "accepted": "2026-03-02 16:24:59 (SEC filing page local time)"
+  },
+  "earnings_8k": {
+    "form": "8-K",
+    "date": "2026-12-02",
+    "report_date": "2026-12-02",
+    "accession": "0001108524-26-000258",
+    "accession_nodash": "000110852426000258",
+    "primary_document": "crm-20261202.htm",
+    "primary_description": "8-K",
+    "accepted_datetime": "2026-12-02T21:06:37.000Z",
+    "cik": "0001108524",
+    "exhibit_99_1": "crm-q3fy27xexhibit991.htm",
+    "accepted": "2026-12-02 16:06:37 (SEC filing page local time)"
+  }
+}

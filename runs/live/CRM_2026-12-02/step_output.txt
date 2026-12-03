@@ -1,0 +1,96 @@
+
+=== CRM ===
+STEP 1 � Resolve ticker to SEC CIK
+CRM -> CIK 0001108524 (Salesforce, Inc.)
+
+STEP 2 � Select latest 10-K, 10-Q, and Item 2.02 earnings 8-K
+  Checking 8-K 2026-12-02 (0001108524-26-000258) for Item 2.02
+8-K: 8-K 0001108524-26-000258 | accepted 2026-12-02 16:06:37 (SEC filing page local time) | crm-20261202.htm
+10-Q: 10-Q 0001108524-26-000190 | accepted 2026-08-26 18:54:46 (SEC filing page local time) | crm-20260731.htm
+10-K: 10-K 0001108524-26-000060 | accepted 2026-03-02 16:24:59 (SEC filing page local time) | crm-20260131.htm
+earnings_8k: 8-K 0001108524-26-000258 | accepted 2026-12-02 16:06:37 (SEC filing page local time) | crm-20261202.htm
+
+STEP 3 � Download and save filing text and metadata: runs/live/CRM_2026-12-02
+
+STEP 4 � XBRL facts for the latest fiscal year (prior year beside each)
+total_revenue: 41525000000 USD | tag=RevenueFromContractWithCustomerExcludingAssessedTax | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=37895000000
+operating_income: 8331000000 USD | tag=OperatingIncomeLoss | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=7205000000
+net_income: 7457000000 USD | tag=NetIncomeLoss | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=6197000000
+diluted_eps: 7.8 USD/shares | tag=EarningsPerShareDiluted | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=6.36
+equity: 59142000000 USD | tag=StockholdersEquity | period= to 2026-01-31 | filing=0001108524-26-000060 | prior=61173000000
+long_term_debt: 10439000000 USD | tag=LongTermDebtNoncurrent | period= to 2026-01-31 | filing=0001108524-26-000060 | prior=8433000000
+current_debt: 4000000000 USD | tag=LongTermDebtCurrent | period= to 2026-01-31 | filing=0001108524-26-000060 | prior=0
+cash_from_operations: 14996000000 USD | tag=NetCashProvidedByUsedInOperatingActivities | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=13092000000
+capex: 594000000 USD | tag=PaymentsToAcquirePropertyPlantAndEquipment | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=658000000
+depreciation: 3631000000 USD | tag=DepreciationAndAmortization | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=3477000000
+diluted_shares: 956000000 shares | tag=WeightedAverageNumberOfDilutedSharesOutstanding | period=2025-02-01 to 2026-01-31 | filing=0001108524-26-000060 | prior=974000000
+Long-term debt components (current + noncurrent): {'LongTermDebtCurrent': 4000000000, 'LongTermDebtNoncurrent': 10439000000}
+
+STEP 5 � Calculate ratios from the printed facts
+Revenue growth: (41525000000.0 - 37895000000.0) / 37895000000.0 = 9.5791%
+Operating margin: 8331000000.0 / 41525000000.0 = 20.0626%
+Return on average equity: 7457000000.0 / ((59142000000.0 + 61173000000.0) / 2) = 12.3958%
+Debt to equity (current + noncurrent long-term debt): 14439000000 / 59142000000.0 = 24.4141%
+Free cash flow: 14996000000.0 - 594000000.0 = 14402000000.0
+
+Filing time used (Eastern): 2026-12-02T16:06:37-05:00
+LSEG close: $192.3700 on 2026-12-02 | source: LSEG Data Library: TR.PriceClose | RIC: CRM.N
+P/E: price 192.37 / diluted EPS 7.8 = 24.6628
+
+STEP 6 � Earnings release lines: total revenue and diluted EPS
+Period headers (read before mapping table values):
+(1) The Company's GAAP tax provision is expected to be approximately 21.3% for the three months ended January 31, 2027 and 23.0% for the year ended January 31, 2027. The GAAP tax rates may fluctuate due to discrete tax items, changes in valuation allowance assessment, future acquisitions, or other transactions.
+3 | Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+(3) During the three months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $0.45 and $0.21 based on a U.S. tax rate of 23.5%, and non-GAAP diluted net
+income per share by $0.47 and $0.22 based on a non-GAAP tax rate of 20.5% and 22.0%, respectively. During the nine months ended October 31, 2026 and 2025, gains on strategic investments impacted GAAP diluted net income per share by $3.33 and $0.16 based on a U.S. tax rate of 23.5%, and non-GAAP diluted net income per share by $3.47 and $0.17 based on a non-GAAP tax rate of 20.5% and 22.0%, respectively.
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+3 | Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 | | |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended
+Ended October 31, 2025 | | Three Months Ended
+Ended July 31, 2025 | | Three Months Ended
+| Three Months Ended
+Ended October 31, 2025 | | Three Months Ended
+Ended July 31, 2025 | | Three Months Ended
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+(3) Stock-based compensation expense included in the GAAP to non-GAAP reconciliation tables above excludes stock-based compensation expense related to restructuring initiatives for each of the three months ended October 31, 2026 and 2025 of $2 million and $14 million, respectively, and for the nine months ended October 31, 2026 and 2025 of $14 million and $29 million, respectively, which are included in the restructuring and acquisition-related costs line.
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, | | Nine Months Ended October 31, |
+| 2026 | | 2025 | | 2026 | | 2025 |
+| Three Months Ended October 31, 2026 | | Three Months Ended July 31, 2026 | | Three Months Ended April 30, 2026 |
+Total revenue row: Total revenues | 11,630 | | | 10,259 | | | 34,108 | | | 30,324 | |
+Diluted EPS row: Diluted net income per share (3) | $ | 2.47 | | | $ | 2.19 | | | $ | 9.15 | | | $ | 5.73 | |
+
+STEP 7 � Peer facts and operating margin on the same revenue definition
+
+Saved primary-company filings and facts to: runs/live/CRM_2026-12-02

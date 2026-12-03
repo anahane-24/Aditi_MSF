@@ -1,0 +1,440 @@
+[
+  {
+    "id": "C001",
+    "text": "Earnings release summary: \"• Revenue of $11.6 billion, up 13% Y/Y and in CC, including $470 million Informatica contribution\" (8-K_Ex99.1_2026-12-02.txt, line 00015, accession 0001108524-26-000258)",
+    "code_mark": "correct",
+    "code_checks": [
+      "The cited line number exists in 8-K_Ex99.1_2026-12-02.txt.",
+      "The quoted claim matches the cited filing line after spacing and formatting normalization."
+    ],
+    "correction": "",
+    "sources": [
+      {
+        "filename": "8-K_Ex99.1_2026-12-02.txt",
+        "lines": [
+          15
+        ],
+        "valid": true,
+        "excerpts": [
+          {
+            "line": 15,
+            "text": "• Revenue of $11.6 billion, up 13% Y/Y and in CC, including $470 million Informatica contribution"
+          }
+        ]
+      }
+    ],
+    "facts": [],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C002",
+    "text": "Diluted EPS disclosure: \"• GAAP diluted net income per share of $2.47, up 13% Y/Y and non-GAAP diluted net income per share of $4.14, up 27% Y/Y\" (8-K_Ex99.1_2026-12-02.txt, line 00017, accession 0001108524-26-000258)",
+    "code_mark": "correct",
+    "code_checks": [
+      "The cited line number exists in 8-K_Ex99.1_2026-12-02.txt.",
+      "The quoted claim matches the cited filing line after spacing and formatting normalization."
+    ],
+    "correction": "",
+    "sources": [
+      {
+        "filename": "8-K_Ex99.1_2026-12-02.txt",
+        "lines": [
+          17
+        ],
+        "valid": true,
+        "excerpts": [
+          {
+            "line": 17,
+            "text": "• GAAP diluted net income per share of $2.47, up 13% Y/Y and non-GAAP diluted net income per share of $4.14, up 27% Y/Y"
+          }
+        ]
+      }
+    ],
+    "facts": [],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C003",
+    "text": "Revenue: $41,525 million; XBRL tag `RevenueFromContractWithCustomerExcludingAssessedTax`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "total_revenue",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD",
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "val": 41525000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "frame": "CY2025",
+        "prior_val": 37895000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C004",
+    "text": "Operating income: $8,331 million; XBRL tag `OperatingIncomeLoss`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "operating_income",
+        "tag": "OperatingIncomeLoss",
+        "unit": "USD",
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "val": 8331000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "frame": "CY2025",
+        "prior_val": 7205000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C005",
+    "text": "Net income: $7,457 million; XBRL tag `NetIncomeLoss`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "net_income",
+        "tag": "NetIncomeLoss",
+        "unit": "USD",
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "val": 7457000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "prior_val": 6197000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C006",
+    "text": "Diluted EPS: $7.80 per share; XBRL tag `EarningsPerShareDiluted`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "diluted_eps",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares",
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "val": 7.8,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "frame": "CY2025",
+        "prior_val": 6.36
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C007",
+    "text": "Stockholders' equity: $59,142 million; XBRL tag `StockholdersEquity`; period 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "equity",
+        "tag": "StockholdersEquity",
+        "unit": "USD",
+        "end": "2026-01-31",
+        "val": 59142000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "prior_val": 61173000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C008",
+    "text": "Current release guidance: \"• Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion, up 8% - 10% Y/Y and 9% - 10% in CC\" (8-K_Ex99.1_2026-12-02.txt, line 00032, accession 0001108524-26-000258)",
+    "code_mark": "correct",
+    "code_checks": [
+      "The cited line number exists in 8-K_Ex99.1_2026-12-02.txt.",
+      "The quoted claim matches the cited filing line after spacing and formatting normalization."
+    ],
+    "correction": "",
+    "sources": [
+      {
+        "filename": "8-K_Ex99.1_2026-12-02.txt",
+        "lines": [
+          32
+        ],
+        "valid": true,
+        "excerpts": [
+          {
+            "line": 32,
+            "text": "• Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion, up 8% - 10% Y/Y and 9% - 10% in CC"
+          }
+        ]
+      }
+    ],
+    "facts": [],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C009",
+    "text": "Insight: The increase in subscription and support revenues for fiscal 2026 was primarily caused by volume-driven increases from new business, which includes new customers, upgrades and additional subscriptions from existing customers. Pricing was not a significant driver of the increase in revenues for the period. Revenues from term software licenses, which are recognized at a point in time, represented approximately six percent of total subscription and support revenues for fiscal 2026 and 2025. Subscription and support revenues accounted for approximately 95 percent and 94 percent of our total revenues for fiscal 2026 and 2025, respectively. (10-K_2026-03-02.txt, line 00792, accession 0001108524-26-000060)",
+    "code_mark": null,
+    "code_checks": [
+      "The cited line number exists in 10-K_2026-03-02.txt."
+    ],
+    "correction": "",
+    "sources": [
+      {
+        "filename": "10-K_2026-03-02.txt",
+        "lines": [
+          792
+        ],
+        "valid": true,
+        "excerpts": [
+          {
+            "line": 792,
+            "text": "The increase in subscription and support revenues for fiscal 2026 was primarily caused by volume-driven increases from new business, which includes new customers, upgrades and additional subscriptions from existing customers. Pricing was not a significant driver of the increase in revenues for the period. Revenues from term software licenses, which are recognized at a point in time, represented approximately six percent of total subscription and support revenues for fiscal 2026 and 2025. Subscription and support revenues accounted for approximately 95 percent and 94 percent of our total revenues for fiscal 2026 and 2025, respectively."
+          }
+        ]
+      }
+    ],
+    "facts": [],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C010",
+    "text": "Current long-term debt: $4,000 million; XBRL tag `LongTermDebtCurrent`; period 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "current_debt",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD",
+        "end": "2026-01-31",
+        "val": 4000000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "prior_val": 0
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C011",
+    "text": "Noncurrent long-term debt: $10,439 million; XBRL tag `LongTermDebtNoncurrent`; period 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "long_term_debt",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD",
+        "end": "2026-01-31",
+        "val": 10439000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "prior_val": 8433000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C012",
+    "text": "Cash from operations: $14,996 million; XBRL tag `NetCashProvidedByUsedInOperatingActivities`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "cash_from_operations",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD",
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "val": 14996000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "frame": "CY2025",
+        "prior_val": 13092000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C013",
+    "text": "Capital spending: $594 million; XBRL tag `PaymentsToAcquirePropertyPlantAndEquipment`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "capex",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD",
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "val": 594000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "frame": "CY2025",
+        "prior_val": 658000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C014",
+    "text": "Depreciation: $3,631 million; XBRL tag `DepreciationAndAmortization`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "code_mark": null,
+    "code_checks": [],
+    "correction": "",
+    "sources": [],
+    "facts": [
+      {
+        "file": "facts.json",
+        "concept": "depreciation",
+        "tag": "DepreciationAndAmortization",
+        "unit": "USD",
+        "start": "2025-02-01",
+        "end": "2026-01-31",
+        "val": 3631000000,
+        "accn": "0001108524-26-000060",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-02",
+        "frame": "CY2025",
+        "prior_val": 3477000000
+      }
+    ],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C015",
+    "text": "Insight: Total revenues | 41,525 | 37,895 | 34,857 | (10-K_2026-03-02.txt, line 01121, accession 0001108524-26-000060)",
+    "code_mark": null,
+    "code_checks": [
+      "The cited line number exists in 10-K_2026-03-02.txt."
+    ],
+    "correction": "",
+    "sources": [
+      {
+        "filename": "10-K_2026-03-02.txt",
+        "lines": [
+          1121
+        ],
+        "valid": true,
+        "excerpts": [
+          {
+            "line": 1121,
+            "text": "Total revenues | 41,525 | 37,895 | 34,857 |"
+          }
+        ]
+      }
+    ],
+    "facts": [],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  },
+  {
+    "id": "C016",
+    "text": "Insight: The majority of the Company's noncurrent remaining performance obligation is expected to be recognized in the next 13 to 36 months. (10-K_2026-03-02.txt, line 01448, accession 0001108524-26-000060)",
+    "code_mark": null,
+    "code_checks": [
+      "The cited line number exists in 10-K_2026-03-02.txt."
+    ],
+    "correction": "",
+    "sources": [
+      {
+        "filename": "10-K_2026-03-02.txt",
+        "lines": [
+          1448
+        ],
+        "valid": true,
+        "excerpts": [
+          {
+            "line": 1448,
+            "text": "The majority of the Company's noncurrent remaining performance obligation is expected to be recognized in the next 13 to 36 months."
+          }
+        ]
+      }
+    ],
+    "facts": [],
+    "arithmetic_check": "No explicit arithmetic expression.",
+    "ratio_definition_check": "No ratio arithmetic is stated in this claim."
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "method": "five-year owner-cash-flow DCF with Gordon-growth terminal value",
+  "years": 5,
+  "owner_cash_flow": {
+    "net_income": 7457000000.0,
+    "depreciation": 3631000000.0,
+    "capex": 594000000.0,
+    "owner_cash_flow": 10494000000.0
+  },
+  "cases": {
+    "bear": {
+      "growth_rate": 0.04,
+      "discount_rate": 0.1,
+      "terminal_growth_rate": 0.02,
+      "pv_explicit": 44483443521.027245,
+      "terminal_value": 162786333361.76642,
+      "pv_terminal": 101077505486.93666,
+      "total_value": 145560949007.9639,
+      "per_share": 152.26040691209613
+    },
+    "base": {
+      "growth_rate": 0.07,
+      "discount_rate": 0.09,
+      "terminal_growth_rate": 0.025,
+      "pv_explicit": 49651438557.86838,
+      "terminal_value": 232097497054.07605,
+      "pv_terminal": 150847448016.73175,
+      "total_value": 200498886574.60013,
+      "per_share": 209.72686880188297
+    },
+    "bull": {
+      "growth_rate": 0.1,
+      "discount_rate": 0.085,
+      "terminal_growth_rate": 0.03,
+      "pv_explicit": 54686707174.349144,
+      "terminal_value": 316503867240.0001,
+      "pv_terminal": 210489448361.05292,
+      "total_value": 265176155535.40207,
+      "per_share": 277.38091583201054
+    }
+  },
+  "diluted_shares": {
+    "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+    "unit": "shares",
+    "start": "2025-02-01",
+    "end": "2026-01-31",
+    "val": 956000000,
+    "accn": "0001108524-26-000060",
+    "fy": 2025,
+    "fp": "FY",
+    "form": "10-K",
+    "filed": "2026-03-02",
+    "frame": "CY2025",
+    "prior_val": 974000000
+  },
+  "market": {
+    "ticker": "CRM",
+    "filed_time_eastern": "2026-12-02T16:06:37-05:00",
+    "close": 192.37,
+    "close_date": "2026-12-02",
+    "source": "LSEG Data Library: TR.PriceClose",
+    "ric": "CRM.N"
+  },
+  "margin_of_safety": 0.08275939511727042,
+  "roe": 0.12395794373103936,
+  "debt_to_equity": 0.24414121943796288,
+  "quantitative_decision": {
+    "rating": "Hold candidate",
+    "allocation_pct": 0.0,
+    "reason": "Price and cash-flow gates fit Hold; the persona must confirm stable competitive advantages."
+  },
+  "client_portfolio_value_usd": 10000000.0,
+  "client_purchase_size_usd": 0.0,
+  "valuation_basis": "equity value from owner cash flow; divide by diluted shares; do not label as enterprise value",
+  "deciding_number": "Margin of Safety percentage against base-case value",
+  "owner_cash_flow_definition_conflict": false,
+  "persona_policy_conflict": false,
+  "pending": []
+}

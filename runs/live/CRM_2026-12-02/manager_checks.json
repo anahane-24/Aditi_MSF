@@ -1,0 +1,32 @@
+[
+  {
+    "part": "Overview",
+    "status": "pass",
+    "responsible_role": "Research Analyst",
+    "problem": ""
+  },
+  {
+    "part": "Market Positioning and Growth Outlook",
+    "status": "pass",
+    "responsible_role": "Research Analyst",
+    "problem": ""
+  },
+  {
+    "part": "Valuation Insights",
+    "status": "fail",
+    "responsible_role": "Financial Analyst",
+    "problem": "The `Insight:` line must cite the filing line that supports its claim. The Insight citation must name a saved filing for this run, its matching accession, and an existing line number. The `Insight:` line must cite the filing line that supports its claim."
+  },
+  {
+    "part": "Future Developments and Strategic Recommendations",
+    "status": "pass",
+    "responsible_role": "Research Analyst",
+    "problem": ""
+  },
+  {
+    "part": "Investment Recommendation",
+    "status": "pass",
+    "responsible_role": "Investment Advisor",
+    "problem": ""
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "ticker": "CRM",
+  "peers": [],
+  "filed_override": "2026-12-02T16:06:37",
+  "filed_time_eastern": "2026-12-02T16:06:37-05:00",
+  "price": 192.37,
+  "price_date": "2026-12-02",
+  "price_source": "LSEG Data Library: TR.PriceClose",
+  "run_time": "2026-12-02T18:19:56-05:00",
+  "step_output_file": "step_output.txt",
+  "framework": "CrewAI Flow"
+}

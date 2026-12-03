@@ -1,0 +1,114 @@
+[
+  {
+    "id": "C001",
+    "mark": "correct",
+    "claim": "Earnings release summary: \"• Revenue of $11.6 billion, up 13% Y/Y and in CC, including $470 million Informatica contribution\" (8-K_Ex99.1_2026-12-02.txt, line 00015, accession 0001108524-26-000258)",
+    "reason": "The cited line number exists in 8-K_Ex99.1_2026-12-02.txt.; The quoted claim matches the cited filing line after spacing and formatting normalization.; Model verifier disagreed; the exact cited filing quote supports this claim.",
+    "correction": ""
+  },
+  {
+    "id": "C002",
+    "mark": "correct",
+    "claim": "Diluted EPS disclosure: \"• GAAP diluted net income per share of $2.47, up 13% Y/Y and non-GAAP diluted net income per share of $4.14, up 27% Y/Y\" (8-K_Ex99.1_2026-12-02.txt, line 00017, accession 0001108524-26-000258)",
+    "reason": "The cited line number exists in 8-K_Ex99.1_2026-12-02.txt.; The quoted claim matches the cited filing line after spacing and formatting normalization.; Model verifier disagreed; the exact cited filing quote supports this claim.",
+    "correction": ""
+  },
+  {
+    "id": "C003",
+    "mark": "correct",
+    "claim": "Revenue: $41,525 million; XBRL tag `RevenueFromContractWithCustomerExcludingAssessedTax`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported revenue of $41,525 million for period 2025-02-01 to 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C004",
+    "mark": "correct",
+    "claim": "Operating income: $8,331 million; XBRL tag `OperatingIncomeLoss`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported operating income of $8,331 million for period 2025-02-01 to 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C005",
+    "mark": "correct",
+    "claim": "Net income: $7,457 million; XBRL tag `NetIncomeLoss`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported net income of $7,457 million for period 2025-02-01 to 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C006",
+    "mark": "correct",
+    "claim": "Diluted EPS: $7.80 per share; XBRL tag `EarningsPerShareDiluted`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported diluted EPS of $7.80 per share for period 2025-02-01 to 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C007",
+    "mark": "correct",
+    "claim": "Stockholders' equity: $59,142 million; XBRL tag `StockholdersEquity`; period 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported stockholders' equity of $59,142 million as of period end 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C008",
+    "mark": "correct",
+    "claim": "Current release guidance: \"• Initiates fourth quarter FY27 revenue guidance of $12.14 billion to $12.29 billion, up 8% - 10% Y/Y and 9% - 10% in CC\" (8-K_Ex99.1_2026-12-02.txt, line 00032, accession 0001108524-26-000258)",
+    "reason": "The cited line number exists in 8-K_Ex99.1_2026-12-02.txt.; The quoted claim matches the cited filing line after spacing and formatting normalization.; Model verifier disagreed; the exact cited filing quote supports this claim.",
+    "correction": ""
+  },
+  {
+    "id": "C009",
+    "mark": "correct",
+    "claim": "Insight: The increase in subscription and support revenues for fiscal 2026 was primarily caused by volume-driven increases from new business, which includes new customers, upgrades and additional subscriptions from existing customers. Pricing was not a significant driver of the increase in revenues for the period. Revenues from term software licenses, which are recognized at a point in time, represented approximately six percent of total subscription and support revenues for fiscal 2026 and 2025. Subscription and support revenues accounted for approximately 95 percent and 94 percent of our total revenues for fiscal 2026 and 2025, respectively. (10-K_2026-03-02.txt, line 00792, accession 0001108524-26-000060)",
+    "reason": "The cited line number exists in 10-K_2026-03-02.txt.",
+    "correction": ""
+  },
+  {
+    "id": "C010",
+    "mark": "correct",
+    "claim": "Current long-term debt: $4,000 million; XBRL tag `LongTermDebtCurrent`; period 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported current long-term debt of $4,000 million as of period end 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C011",
+    "mark": "correct",
+    "claim": "Noncurrent long-term debt: $10,439 million; XBRL tag `LongTermDebtNoncurrent`; period 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported noncurrent long-term debt of $10,439 million as of period end 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C012",
+    "mark": "correct",
+    "claim": "Cash from operations: $14,996 million; XBRL tag `NetCashProvidedByUsedInOperatingActivities`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported cash from operations of $14,996 million for period 2025-02-01 to 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C013",
+    "mark": "correct",
+    "claim": "Capital spending: $594 million; XBRL tag `PaymentsToAcquirePropertyPlantAndEquipment`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported capital spending of $594 million for period 2025-02-01 to 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C014",
+    "mark": "correct",
+    "claim": "Depreciation: $3,631 million; XBRL tag `DepreciationAndAmortization`; period 2025-02-01 to 2026-01-31; Form 10-K accession 0001108524-26-000060.",
+    "reason": "XBRL fact matches the reported depreciation of $3,631 million for period 2025-02-01 to 2026-01-31.",
+    "correction": ""
+  },
+  {
+    "id": "C015",
+    "mark": "correct",
+    "claim": "Insight: Total revenues | 41,525 | 37,895 | 34,857 | (10-K_2026-03-02.txt, line 01121, accession 0001108524-26-000060)",
+    "reason": "The cited line number exists in 10-K_2026-03-02.txt.",
+    "correction": ""
+  },
+  {
+    "id": "C016",
+    "mark": "correct",
+    "claim": "Insight: The majority of the Company's noncurrent remaining performance obligation is expected to be recognized in the next 13 to 36 months. (10-K_2026-03-02.txt, line 01448, accession 0001108524-26-000060)",
+    "reason": "The cited line number exists in 10-K_2026-03-02.txt.",
+    "correction": ""
+  }
+]

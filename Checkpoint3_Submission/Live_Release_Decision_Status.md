@@ -1,8 +1,29 @@
 # Future live-release decision status
 
-Checked: 2026-11-29
+Checked: 2026-12-03
 
-Status: **Team decision recorded. The live report is pending until Salesforce files its next eligible earnings release.**
+Status: **Salesforce CRM has a live run with a source-backed corrected report. The run and GitHub publication occurred within 24 hours of the 8-K accepted time. The original model report remains failed and preserved.**
+
+## Salesforce live report
+
+```text
+Company: Salesforce, Inc. (CRM)
+Filing: Form 8-K, accession 0001108524-26-000258
+SEC accepted time: 2026-12-02 16:06:37 Eastern Standard Time
+SEC filing index: https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/
+Runner: Aditi Nahane
+Run time: 2026-12-02 18:19:56 Eastern Standard Time
+Run delay: 2 hours, 13 minutes, 19 seconds after acceptance
+Market close: $192.37 on 2026-12-02
+Market-data source: LSEG Data Library, TR.PriceClose, RIC CRM.N
+Original model report: failed; original refusal marks preserved
+Corrected report: 16/16 Verifier marks correct; worksheet hook passed; final hook 16 passed, 0 refused; offline replay 16 passed, 0 refused
+Evidence: ../runs/live/CRM_2026-12-02/
+```
+
+The original model-generated report failed its checks. The deterministic, source-backed correction passed its Verifier and required hooks. The two stages are preserved separately in the evidence folder. The runner confirmed that the LSEG agreement permits publication of the price and report. No credentials or `.env` file are included.
+
+The run was committed and pushed before the 8-K's 24-hour deadline of 2026-12-03 16:06:37 Eastern Standard Time. The commit records the actual commit and publication time; no timestamp was backdated.
 
 ```text
 Company: Salesforce, Inc.
@@ -42,4 +63,4 @@ When either selected company's eligible 8-K appears, its runner must:
 4. Keep a failed run and its original marks. Correct only the source, code, or instructions, then rerun. Do not edit filings, facts, or marks to force a pass.
 5. Record the result in `runs/live` or the team's documented live-run location and update the Checkpoint 3 live-run table.
 
-Until the filing occurs and the desk runs within the 24-hour window, no Salesforce live report is complete.
+The Salesforce report is recorded above. The DocuSign report remains pending until its eligible filing appears and its assigned runner completes and records a run within 24 hours.
