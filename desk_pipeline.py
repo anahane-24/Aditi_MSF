@@ -22,14 +22,22 @@ import worksheet
 BASE = Path(__file__).resolve().parent
 
 
+def write_console(text: str, stream) -> None:
+    """Write captured UTF-8 output even when the Windows console uses cp1252."""
+    encoding = getattr(stream, "encoding", None) or "utf-8"
+    safe_text = text.encode(encoding, errors="replace").decode(encoding, errors="replace")
+    stream.write(safe_text)
+    stream.flush()
+
+
 def run_command(command: list[str], part: str) -> str:
     print(f"PART: {part}", flush=True)
     started = time.perf_counter()
     result = subprocess.run(command, cwd=BASE, capture_output=True, text=True, encoding="utf-8", errors="replace")
     if result.stdout:
-        print(result.stdout, end="", flush=True)
+        write_console(result.stdout, sys.stdout)
     if result.stderr:
-        print(result.stderr, end="", file=sys.stderr, flush=True)
+        write_console(result.stderr, sys.stderr)
     if result.returncode:
         raise RuntimeError(f"{part} stopped with exit code {result.returncode}")
     print(f"TIME: {part} {time.perf_counter() - started:.2f} seconds", flush=True)
