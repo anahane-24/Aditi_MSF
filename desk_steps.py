@@ -187,7 +187,10 @@ TAG_CANDIDATES = {
     "cash_from_operations": ["NetCashProvidedByUsedInOperatingActivities"],
     # Filers use more than one standard concept for productive-asset spending.
     "capex": ["PaymentsToAcquirePropertyPlantAndEquipment", "PaymentsToAcquireProductiveAssets"],
-    "depreciation": ["Depreciation"],
+    # Some filers report fixed-asset depreciation under this standard concept.
+    # Keep it after the narrower Depreciation concept so that it is only used
+    # when the filer does not provide the narrower tag.
+    "depreciation": ["Depreciation", "DepreciationDepletionAndAmortization"],
     "diluted_shares": ["WeightedAverageNumberOfDilutedSharesOutstanding"],
 }
 
