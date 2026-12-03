@@ -70,8 +70,23 @@ def evaluate_quantitative_rules(
     lower = float(rules["hold_min_price_to_base_value"]) * base_value
     upper = float(rules["hold_max_price_to_base_value"]) * base_value
     if lower <= price <= upper and owner_cash_flow >= 0:
+        buy_minimum = float(rules["buy_min_margin_of_safety"])
+        if margin_of_safety < buy_minimum:
+            reason = (
+                f"Price and cash-flow gates fit Hold. Margin of safety is "
+                f"{margin_of_safety:.2%}, below the {buy_minimum:.1%} minimum "
+                "for a purchase, so the written policy sets allocation to 0%. "
+                "The persona must confirm stable competitive advantages separately; "
+                "the quantitative screen does not assess them."
+            )
+        else:
+            reason = (
+                "Price and cash-flow gates fit Hold. The quantitative screen "
+                "sets allocation to 0% for Hold candidates. The persona must "
+                "confirm stable competitive advantages separately."
+            )
         return {"rating": "Hold candidate", "allocation_pct": float(rules["no_purchase_allocation_pct"]),
-                "reason": "Price and cash-flow gates fit Hold; the persona must confirm stable competitive advantages."}
+                "reason": reason}
     return {"rating": "Review required", "allocation_pct": float(rules["no_purchase_allocation_pct"]),
             "reason": "The written numeric rules do not assign a rating to this case."}
 

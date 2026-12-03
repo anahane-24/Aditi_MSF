@@ -23,6 +23,8 @@ Evidence: ../runs/live/CRM_2026-12-02/
 
 The original model-generated report failed its checks. The deterministic, source-backed correction passed its Verifier and required hooks. The two stages are preserved separately in the evidence folder. The runner confirmed that the LSEG agreement permits publication of the price and report. No credentials or `.env` file are included.
 
+The separate [qualitative review](../runs/live/CRM_2026-12-02/qualitative_review.md) found that the filings do not confirm a stable competitive advantage. The numeric result remains Hold candidate; the 8.28% margin of safety is below the 20.0% purchase threshold, so the saved policy requires 0% allocation. The worksheet does not mark missing numeric inputs as “Review required” for this run.
+
 The run was committed and pushed before the 8-K's 24-hour deadline of 2026-12-03 16:06:37 Eastern Standard Time. The commit records the actual commit and publication time; no timestamp was backdated.
 
 ```text

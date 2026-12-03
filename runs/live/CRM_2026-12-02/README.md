@@ -21,7 +21,7 @@ The original agent report is preserved in `report.md`. Its original agent-report
 
 The original hook summary reports 26 claims, 8 passed, and 19 refused. Those pass/refusal counts total 27. The original mark files are included unchanged; the count discrepancy is preserved rather than silently reconciled.
 
-The worksheet records a $209.73 base-case value per diluted share and an 8.28% margin of safety at the $192.37 close. Its decision is **Hold candidate**, with **0% allocation** and **Review required** because the available price produces no allocation under the saved policy. These are worksheet outputs, not a claim that the company is suitable for an investment.
+The worksheet records a $209.73 base-case value per diluted share and an 8.28% margin of safety at the $192.37 close. Its decision is **Hold candidate**, with **0% allocation** because the margin of safety is below the saved policy's 20.0% purchase threshold. The separate [qualitative review](qualitative_review.md) finds that the filings do not confirm a stable competitive advantage. The worksheet does not return “Review required” for this run because the required numeric inputs were present. These are worksheet outputs, not a claim that the company is suitable for an investment.
 
 ## Evidence files
 
@@ -34,6 +34,7 @@ The worksheet records a $209.73 base-case value per diluted share and an 8.28% m
 - `source_corrected_report.md`, `source_corrected_joined_report.md`, and `source_corrected_manager_checks.json` record the correction and checks.
 - `desk_final_report.md`, `verification_items.json`, `final_hook_marks.json`, `worksheet_output.md`, `worksheet_calculations.json`, `worksheet_hook_marks.json`, and `replay_hook_marks.json` record the corrected report and final checks.
 - `run_metadata.json` records the ticker, filing time, close, source, and run time.
+- `qualitative_review.md` records the source-based moat assessment and its limits.
 
 The preserved source filing index is available at [SEC EDGAR](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/).
 
