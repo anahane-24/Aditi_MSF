@@ -43,6 +43,7 @@ Original model report: failed; original refusal marks preserved
 Corrected report: 17/17 Verifier marks correct; worksheet hook passed; final hook 17 passed, 0 refused; offline replay 17 passed, 0 refused
 Evidence: ../runs/live/DOCU_2026-12-03/
 Runtime note: Python 3.12 CLI run; this was not an unaided README ready-check run
+GitHub evidence commit: 9e7ca6081ffeed6c221362cf18ef1f74cf3d1935, pushed to PR #15 at about 11:13 a.m. Eastern on December 4, 2026; PR #15 remains open and unmerged
 ```
 
 The original model-generated report was refused. The separate deterministic source-backed correction passed the Verifier, worksheet hook, final evidence hook, and offline replay. It includes the Q3 FY2027 release metrics from the saved 8-K lines and the FY2026 annual facts used by the worksheet. The Q3 release facts and zero-debt facts are labeled as text-derived filing facts; they are not XBRL tags. The run and its GitHub publication were completed before the 8-K's 24-hour deadline of 2026-12-04 16:06:45 Eastern Standard Time. The original report and refusal marks remain preserved. No timestamp was backdated.

@@ -10,6 +10,7 @@
 - Desk command: `py -3.12 desk_pipeline.py DOCU --filed 2026-12-03T16:06:45`
 - Runtime: Python 3.12. This assistant-operated CLI run did not follow the README's Python 3.13 setup and does not count as the unaided ready check.
 - Operator: Codex assistant, at Aditi's request
+- GitHub evidence commit: `9e7ca6081ffeed6c221362cf18ef1f74cf3d1935`, pushed to [PR #15](https://github.com/anahane-24/Aditi_MSF/pull/15) at about 11:13 a.m. Eastern on December 4, 2026. PR #15 is open and unmerged.
 - Share price: $76.72 per share, December 3, 2026 close
 - Price source: LSEG Data Library, `TR.PriceClose`, RIC `DOCU.O`
 
