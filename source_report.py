@@ -60,7 +60,12 @@ def _display_value(fact: dict[str, Any]) -> str:
         # base-unit fact and fail exact verification. Keep share counts exact.
         return f"{value:,.0f} shares"
     millions = value / 1_000_000
-    decimals = 3 if math.isclose(value, round(value / 1_000) * 1_000, rel_tol=0, abs_tol=1e-6) else 6
+    rounded = round(value)
+    if math.isclose(value, rounded, rel_tol=0, abs_tol=1e-6):
+        remainder = abs(rounded) % 1_000_000
+        decimals = 0 if remainder == 0 else 3 if remainder % 1_000 == 0 else 6
+    else:
+        decimals = 6
     return f"${millions:,.{decimals}f} million"
 
 

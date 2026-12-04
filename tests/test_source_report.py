@@ -18,6 +18,10 @@ class SourceReportTests(unittest.TestCase):
         fact = {"val": 1_996_000_000, "unit": "USD"}
         self.assertEqual(source_report._display_value(fact), "$1,996 million")
 
+    def test_value_format_preserves_thousands_below_one_million(self) -> None:
+        fact = {"val": 129_039_123_000, "unit": "USD"}
+        self.assertEqual(source_report._display_value(fact), "$129,039.123 million")
+
     def test_diluted_shares_display_exact_base_unit_value(self) -> None:
         fact = {"val": 14_720_306_000, "unit": "shares"}
         self.assertEqual(source_report._display_value(fact), "14,720,306,000 shares")
