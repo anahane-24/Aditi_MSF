@@ -5,6 +5,11 @@ import desk_steps
 
 
 class DeskStepsFactTests(unittest.TestCase):
+    def test_plain_text_decodes_utf8_punctuation(self):
+        raw = "Quarter – bullet • analyst’s “note”".encode("utf-8")
+
+        self.assertEqual(desk_steps.plain_text(raw), "Quarter – bullet • analyst’s “note”")
+
     def test_depreciation_uses_fixed_asset_xbrl_tag_when_narrow_tag_is_absent(self):
         def row(val):
             return {
