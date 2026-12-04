@@ -1,8 +1,8 @@
-# Future live-release decision status
+# Live-release decision status
 
-Checked: 2026-12-03
+Checked: 2026-12-04
 
-Status: **Salesforce CRM has a live run with a source-backed corrected report. The run and GitHub publication occurred within 24 hours of the 8-K accepted time. The original model report remains failed and preserved.**
+Status: **Salesforce CRM and DocuSign DOCU have live runs with source-backed corrected reports. Both runs and their GitHub publication are recorded within 24 hours of the relevant 8-K accepted times. Both original model reports remain failed and preserved.**
 
 ## Salesforce live report
 
@@ -27,6 +27,26 @@ The separate [qualitative review](../runs/live/CRM_2026-12-02/qualitative_review
 
 The run was committed and pushed before the 8-K's 24-hour deadline of 2026-12-03 16:06:37 Eastern Standard Time. The commit records the actual commit and publication time; no timestamp was backdated.
 
+## DocuSign live report
+
+```text
+Company: Docusign, Inc. (DOCU)
+Filing: Form 8-K, accession 0001261333-26-000108
+SEC accepted time: 2026-12-03 16:06:45 Eastern Standard Time
+SEC filing index: https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/
+Operator: Codex assistant, at Aditi's request
+Run time: 2026-12-04 10:51:50 Eastern Standard Time
+Run delay: 18 hours, 45 minutes, 5 seconds after acceptance
+Market close: $76.72 on 2026-12-03
+Market-data source: LSEG Data Library, TR.PriceClose, RIC DOCU.O
+Original model report: failed; original refusal marks preserved
+Corrected report: 17/17 Verifier marks correct; worksheet hook passed; final hook 17 passed, 0 refused; offline replay 17 passed, 0 refused
+Evidence: ../runs/live/DOCU_2026-12-03/
+Runtime note: Python 3.12 CLI run; this was not an unaided README ready-check run
+```
+
+The original model-generated report was refused. The separate deterministic source-backed correction passed the Verifier, worksheet hook, final evidence hook, and offline replay. It includes the Q3 FY2027 release metrics from the saved 8-K lines and the FY2026 annual facts used by the worksheet. The Q3 release facts and zero-debt facts are labeled as text-derived filing facts; they are not XBRL tags. The run and its GitHub publication were completed before the 8-K's 24-hour deadline of 2026-12-04 16:06:45 Eastern Standard Time. The original report and refusal marks remain preserved. No timestamp was backdated.
+
 ```text
 Company: Salesforce, Inc.
 Ticker: CRM
@@ -39,7 +59,7 @@ Team members who agreed: Aditi Nahane, Shachi, and Mrunalini
 Decision date: 2026-11-29
 ```
 
-## Second live report
+## DocuSign live-report plan and result
 
 ```text
 Company: Docusign, Inc.
@@ -53,7 +73,7 @@ Team agreement: Confirmed
 Decision date: 2026-11-29
 ```
 
-The expected release date is a plan, not proof that an eligible filing is available. The team selected DOCU, with Aditi as primary runner and Shachi as backup. When DocuSign files its earnings 8-K, the runner must use that filing's EDGAR `Accepted` time and run the desk within 24 hours. Save its run evidence as a separate live report.
+The expected date was a plan. DocuSign filed the eligible 8-K on December 3, 2026. The completed report is saved separately at `../runs/live/DOCU_2026-12-03/`.
 
 ## Run requirements
 
@@ -65,4 +85,4 @@ When either selected company's eligible 8-K appears, its runner must:
 4. Keep a failed run and its original marks. Correct only the source, code, or instructions, then rerun. Do not edit filings, facts, or marks to force a pass.
 5. Record the result in `runs/live` or the team's documented live-run location and update the Checkpoint 3 live-run table.
 
-The Salesforce report is recorded above. The DocuSign report remains pending until its eligible filing appears and its assigned runner completes and records a run within 24 hours.
+The Salesforce and DocuSign reports are recorded above. Both original model reports failed; both separate source-backed corrections passed their recorded Verifier and required hooks. The DocuSign run was assistant-operated and does not satisfy the separate unaided README ready check.

@@ -1,0 +1,80 @@
+{
+  "status": "complete",
+  "method": "five-year owner-cash-flow DCF with Gordon-growth terminal value",
+  "years": 5,
+  "owner_cash_flow": {
+    "net_income": 309085000.0,
+    "depreciation": 100000000.0,
+    "capex": 106445000.0,
+    "owner_cash_flow": 302640000.0
+  },
+  "cases": {
+    "bear": {
+      "growth_rate": 0.04,
+      "discount_rate": 0.1,
+      "terminal_growth_rate": 0.02,
+      "pv_explicit": 1282873008.1192763,
+      "terminal_value": 4694649888.374785,
+      "pv_terminal": 2915008219.989186,
+      "total_value": 4197881228.1084623,
+      "per_share": 20.074222343884614
+    },
+    "base": {
+      "growth_rate": 0.07,
+      "discount_rate": 0.09,
+      "terminal_growth_rate": 0.025,
+      "pv_explicit": 1431914557.3807209,
+      "terminal_value": 6693537879.592682,
+      "pv_terminal": 4350340353.324159,
+      "total_value": 5782254910.70488,
+      "per_share": 27.65068005004294
+    },
+    "bull": {
+      "growth_rate": 0.1,
+      "discount_rate": 0.085,
+      "terminal_growth_rate": 0.03,
+      "pv_explicit": 1577128364.7079303,
+      "terminal_value": 9127761614.400002,
+      "pv_terminal": 6070376086.52459,
+      "total_value": 7647504451.23252,
+      "per_share": 36.57028305182968
+    }
+  },
+  "diluted_shares": {
+    "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+    "unit": "shares",
+    "start": "2025-02-01",
+    "end": "2026-01-31",
+    "val": 209118000,
+    "accn": "0001261333-26-000021",
+    "fy": 2026,
+    "fp": "FY",
+    "form": "10-K",
+    "filed": "2026-03-18",
+    "frame": "CY2025",
+    "prior_val": 210339000
+  },
+  "market": {
+    "ticker": "DOCU",
+    "filed_time_eastern": "2026-12-03T16:06:45-05:00",
+    "close": 76.72,
+    "close_date": "2026-12-03",
+    "source": "LSEG Data Library: TR.PriceClose",
+    "ric": "DOCU.O"
+  },
+  "margin_of_safety": -1.7746153028117246,
+  "roe": 0.1576758341767606,
+  "debt_to_equity": 0.0,
+  "quantitative_decision": {
+    "rating": "Sell / Avoid",
+    "allocation_pct": 0.0,
+    "reason": "At least one written Sell / Avoid condition is true."
+  },
+  "client_portfolio_value_usd": 10000000.0,
+  "client_purchase_size_usd": 0.0,
+  "valuation_basis": "equity value from owner cash flow; divide by diluted shares; do not label as enterprise value",
+  "deciding_number": "Margin of Safety percentage against base-case value",
+  "owner_cash_flow_definition_conflict": false,
+  "persona_policy_conflict": false,
+  "pending": []
+}

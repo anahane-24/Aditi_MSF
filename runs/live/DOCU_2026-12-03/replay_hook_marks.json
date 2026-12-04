@@ -1,0 +1,776 @@
+{
+  "report": "C:\\Users\\ahnah\\orca\\Aditi_MSF-public-demo\\runs\\live\\DOCU_2026-12-03\\desk_final_report.md",
+  "run_dir": "C:\\Users\\ahnah\\orca\\Aditi_MSF-public-demo\\runs\\live\\DOCU_2026-12-03",
+  "claim_count": 17,
+  "passed": 17,
+  "refused": 0,
+  "marks": [
+    {
+      "id": "C001",
+      "mark": "passed",
+      "claim": "Q3 total revenue was $896.9 million; tag `Q3RevenueFromEarningsRelease`; quarter ended 2026-10-31; Form 8-K accession 0001261333-26-000108; 8-K_Ex99.1_2026-12-03.txt, line 13.",
+      "sources": [
+        {
+          "filename": "8-K_Ex99.1_2026-12-03.txt",
+          "lines": [
+            13
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 13,
+              "text": "▪ Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates ."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "q3_revenue",
+          "tag": "Q3RevenueFromEarningsRelease",
+          "unit": "USD",
+          "val": 896900000,
+          "start": "",
+          "end": "2026-10-31",
+          "form": "8-K Exhibit 99.1",
+          "filed": "2026-12-03",
+          "accn": "0001261333-26-000108",
+          "source_type": "reported earnings release text",
+          "source_document": "8-K_Ex99.1_2026-12-03.txt",
+          "source_line": 13,
+          "source_text": "▪ Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates ."
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 8-K_Ex99.1_2026-12-03.txt."
+      ]
+    },
+    {
+      "id": "C002",
+      "mark": "passed",
+      "claim": "Revenue increased 9.6% year over year; tag `Q3RevenueGrowthPercent`; quarter ended 2026-10-31; Form 8-K accession 0001261333-26-000108; 8-K_Ex99.1_2026-12-03.txt, line 13.",
+      "sources": [
+        {
+          "filename": "8-K_Ex99.1_2026-12-03.txt",
+          "lines": [
+            13
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 13,
+              "text": "▪ Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates ."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "q3_revenue_growth_pct",
+          "tag": "Q3RevenueGrowthPercent",
+          "unit": "percent",
+          "val": 9.6,
+          "start": "",
+          "end": "2026-10-31",
+          "form": "8-K Exhibit 99.1",
+          "filed": "2026-12-03",
+          "accn": "0001261333-26-000108",
+          "source_type": "reported earnings release text",
+          "source_document": "8-K_Ex99.1_2026-12-03.txt",
+          "source_line": 13,
+          "source_text": "▪ Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates ."
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 8-K_Ex99.1_2026-12-03.txt."
+      ]
+    },
+    {
+      "id": "C003",
+      "mark": "passed",
+      "claim": "Foreign exchange provided an approximately 1.0% benefit to revenue; tag `Q3RevenueFXBenefitPercent`; quarter ended 2026-10-31; Form 8-K accession 0001261333-26-000108; 8-K_Ex99.1_2026-12-03.txt, line 13.",
+      "sources": [
+        {
+          "filename": "8-K_Ex99.1_2026-12-03.txt",
+          "lines": [
+            13
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 13,
+              "text": "▪ Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates ."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "q3_fx_benefit_pct",
+          "tag": "Q3RevenueFXBenefitPercent",
+          "unit": "percent",
+          "val": 1.0,
+          "start": "",
+          "end": "2026-10-31",
+          "form": "8-K Exhibit 99.1",
+          "filed": "2026-12-03",
+          "accn": "0001261333-26-000108",
+          "source_type": "reported earnings release text",
+          "source_document": "8-K_Ex99.1_2026-12-03.txt",
+          "source_line": 13,
+          "source_text": "▪ Revenue was $896.9 million, a 9.6% year-over-year increase including a benefit of approximately 1.0% from the impact of foreign exchange rates ."
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 8-K_Ex99.1_2026-12-03.txt."
+      ]
+    },
+    {
+      "id": "C004",
+      "mark": "passed",
+      "claim": "IAM represented 17.4% of total ARR as of October 31, 2026 (2026-10-31), compared with 15.1% as of July 31, 2026 (2026-07-31); tag `IAMShareOfTotalARRPercent`; Form 8-K accession 0001261333-26-000108; 8-K_Ex99.1_2026-12-03.txt, line 14.",
+      "sources": [
+        {
+          "filename": "8-K_Ex99.1_2026-12-03.txt",
+          "lines": [
+            14
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 14,
+              "text": "▪ Intelligent Agreement Management (“IAM”) represented 17.4% of our total Annual Recurring Revenue (“ARR”) as of October 31, 2026, compared to 15.1% of our total ARR as of July 31, 2026 ."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "iam_arr_share_pct",
+          "tag": "IAMShareOfTotalARRPercent",
+          "unit": "percent",
+          "val": 17.4,
+          "start": "",
+          "end": "2026-10-31",
+          "form": "8-K Exhibit 99.1",
+          "filed": "2026-12-03",
+          "accn": "0001261333-26-000108",
+          "source_type": "reported earnings release text",
+          "source_document": "8-K_Ex99.1_2026-12-03.txt",
+          "source_line": 14,
+          "source_text": "▪ Intelligent Agreement Management (“IAM”) represented 17.4% of our total Annual Recurring Revenue (“ARR”) as of October 31, 2026, compared to 15.1% of our total ARR as of July 31, 2026 .",
+          "prior_val": 15.1,
+          "prior_end": "2026-07-31"
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 8-K_Ex99.1_2026-12-03.txt."
+      ]
+    },
+    {
+      "id": "C005",
+      "mark": "passed",
+      "claim": "Insight: Stockholders' equity was $1,917.820 million; tag `StockholdersEquity`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 1197.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            1197
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 1197,
+              "text": "Total stockholders’ equity | 1,917,820 | 2,002,692 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "equity",
+          "tag": "StockholdersEquity",
+          "unit": "USD",
+          "end": "2026-01-31",
+          "val": 1917820000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "prior_val": 2002692000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C006",
+      "mark": "passed",
+      "claim": "Revenue: $3,219.500 million; tag `RevenueFromContractWithCustomerExcludingAssessedTax`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 731.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            731
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 731,
+              "text": "Total revenue | $ | 3,219,500 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "total_revenue",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 3219500000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "frame": "CY2025",
+          "prior_val": 2976739000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C007",
+      "mark": "passed",
+      "claim": "Operating income: $298.579 million; tag `OperatingIncomeLoss`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 734.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            734
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 734,
+              "text": "Income from operations | 298,579 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "operating_income",
+          "tag": "OperatingIncomeLoss",
+          "unit": "USD",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 298579000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "frame": "CY2025",
+          "prior_val": 199928000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C008",
+      "mark": "passed",
+      "claim": "Net income: $309.085 million; tag `NetIncomeLoss`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 735.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            735
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 735,
+              "text": "Net income | 309,085 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "net_income",
+          "tag": "NetIncomeLoss",
+          "unit": "USD",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 309085000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "prior_val": 1067885000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C009",
+      "mark": "passed",
+      "claim": "Diluted EPS: $1.48 per share; tag `EarningsPerShareDiluted`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 1228.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            1228
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 1228,
+              "text": "Diluted | $ | 1.48 | $ | 5.08 | $ | 0.36 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "diluted_eps",
+          "tag": "EarningsPerShareDiluted",
+          "unit": "USD/shares",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 1.48,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "frame": "CY2025",
+          "prior_val": 5.08
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C010",
+      "mark": "passed",
+      "claim": "Stockholders' equity: $1,917.820 million; tag `StockholdersEquity`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 1197.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            1197
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 1197,
+              "text": "Total stockholders’ equity | 1,917,820 | 2,002,692 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "equity",
+          "tag": "StockholdersEquity",
+          "unit": "USD",
+          "end": "2026-01-31",
+          "val": 1917820000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "prior_val": 2002692000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C011",
+      "mark": "passed",
+      "claim": "Current long-term debt: $0.000 million; tag `NoOutstandingBorrowings`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 882.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            882
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 882,
+              "text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "current_debt",
+          "tag": "NoOutstandingBorrowings",
+          "unit": "USD",
+          "val": 0,
+          "start": "",
+          "end": "2026-01-31",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "accn": "0001261333-26-000021",
+          "source_type": "explicit filing text",
+          "source_document": "10-K_2026-03-18.txt",
+          "source_line": 882,
+          "source_text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+        },
+        {
+          "file": "facts.json",
+          "concept": "long_term_debt",
+          "tag": "NoOutstandingBorrowings",
+          "unit": "USD",
+          "val": 0,
+          "start": "",
+          "end": "2026-01-31",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "accn": "0001261333-26-000021",
+          "source_type": "explicit filing text",
+          "source_document": "10-K_2026-03-18.txt",
+          "source_line": 882,
+          "source_text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C012",
+      "mark": "passed",
+      "claim": "Noncurrent long-term debt: $0.000 million; tag `NoOutstandingBorrowings`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 882.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            882
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 882,
+              "text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "current_debt",
+          "tag": "NoOutstandingBorrowings",
+          "unit": "USD",
+          "val": 0,
+          "start": "",
+          "end": "2026-01-31",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "accn": "0001261333-26-000021",
+          "source_type": "explicit filing text",
+          "source_document": "10-K_2026-03-18.txt",
+          "source_line": 882,
+          "source_text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+        },
+        {
+          "file": "facts.json",
+          "concept": "long_term_debt",
+          "tag": "NoOutstandingBorrowings",
+          "unit": "USD",
+          "val": 0,
+          "start": "",
+          "end": "2026-01-31",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "accn": "0001261333-26-000021",
+          "source_type": "explicit filing text",
+          "source_document": "10-K_2026-03-18.txt",
+          "source_line": 882,
+          "source_text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C013",
+      "mark": "passed",
+      "claim": "Cash from operations: $1,165.007 million; tag `NetCashProvidedByUsedInOperatingActivities`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 1007.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            1007
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 1007,
+              "text": "Net cash provided by operating activities | $ | 1,165,007 | $ | 1,017,272 | $ | 979,526 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "cash_from_operations",
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "unit": "USD",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 1165007000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "frame": "CY2025",
+          "prior_val": 1017272000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C014",
+      "mark": "passed",
+      "claim": "Capital spending: $106.445 million; tag `PaymentsToAcquirePropertyPlantAndEquipment`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 1008.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            1008
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 1008,
+              "text": "Less: Purchases of property and equipment | (106,445) | (96,988) | (92,391) |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "capex",
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "unit": "USD",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 106445000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "frame": "CY2025",
+          "prior_val": 96988000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C015",
+      "mark": "passed",
+      "claim": "Depreciation: $100.000 million; tag `Depreciation`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 1587.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            1587
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 1587,
+              "text": "Depreciation and amortization expenses associated with property and equipment were $ 100.0 million, $ 83.1 million and $ 75.7 million in the years ended January 31, 2026, 2025 and 2024. This included amortization expense related to capitalized internally-developed software costs of $ 76.5 million, $ 55.2 million and $ 35.1 million in the respective years ."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "depreciation",
+          "tag": "Depreciation",
+          "unit": "USD",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 100000000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "frame": "CY2025",
+          "prior_val": 83100000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C016",
+      "mark": "passed",
+      "claim": "Insight: Revenue was $3,219.500 million; tag `RevenueFromContractWithCustomerExcludingAssessedTax`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 731.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            731
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 731,
+              "text": "Total revenue | $ | 3,219,500 |"
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "total_revenue",
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "unit": "USD",
+          "start": "2025-02-01",
+          "end": "2026-01-31",
+          "val": 3219500000,
+          "accn": "0001261333-26-000021",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "frame": "CY2025",
+          "prior_val": 2976739000
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    },
+    {
+      "id": "C017",
+      "mark": "passed",
+      "claim": "Insight: Noncurrent long-term debt was $0.000 million; tag `NoOutstandingBorrowings`; period end 2026-01-31; Form 10-K accession 0001261333-26-000021; 10-K_2026-03-18.txt, line 882.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            882
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 882,
+              "text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+            }
+          ]
+        }
+      ],
+      "facts": [
+        {
+          "file": "facts.json",
+          "concept": "current_debt",
+          "tag": "NoOutstandingBorrowings",
+          "unit": "USD",
+          "val": 0,
+          "start": "",
+          "end": "2026-01-31",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "accn": "0001261333-26-000021",
+          "source_type": "explicit filing text",
+          "source_document": "10-K_2026-03-18.txt",
+          "source_line": 882,
+          "source_text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+        },
+        {
+          "file": "facts.json",
+          "concept": "long_term_debt",
+          "tag": "NoOutstandingBorrowings",
+          "unit": "USD",
+          "val": 0,
+          "start": "",
+          "end": "2026-01-31",
+          "fy": 2026,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2026-03-18",
+          "accn": "0001261333-26-000021",
+          "source_type": "explicit filing text",
+          "source_document": "10-K_2026-03-18.txt",
+          "source_line": 882,
+          "source_text": "In May 2025, we entered into an agreement with a syndicate of banks, which provides for a secured revolving credit facility (“Credit Facility”) in the aggregate principal amount of $750.0 million and may be increased by an additional $250.0 million subject to customary terms and conditions. The Credit Facility superseded and replaced the revolving credit facility that we previously entered into in January 2021. As of January 31, 2026, there were no outstanding borrowings under the Credit Facility, and we were in compliance with related covenants. The Credit Facility matures in May 2030 and is available to optimize our capital structure and strengthen our balance sheet. We have included additional information in Note 8 to the Condensed Consolidated Financial Statements, included in Part II, Item 8 of this Annual Report on Form 10-K."
+        }
+      ],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt."
+      ]
+    }
+  ],
+  "worksheet": {
+    "mark": "passed",
+    "checks": [
+      "Worksheet inputs, sources, and arithmetic match saved facts."
+    ]
+  },
+  "verifier_marks": {
+    "mark": "passed",
+    "checks": [
+      "All model-verifier marks are correct."
+    ]
+  },
+  "overall_status": "passed"
+}

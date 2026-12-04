@@ -9,7 +9,7 @@ import os
 import re
 import time
 from http.client import RemoteDisconnected
-from datetime import datetime
+from datetime import date, datetime
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote
@@ -250,8 +250,139 @@ def get_facts(cik: str, ua: str, filing: dict) -> dict[str, dict]:
     return results
 
 
+def add_filing_backed_zero_debt_facts(
+    facts: dict[str, dict], filing_text: str, filing: dict, filename: str, cik: str
+) -> dict[str, dict]:
+    """Add DocuSign's reported zero borrowing balances when its 10-K states them."""
+    if cik.lstrip("0") != "1261333" or filing.get("form") != "10-K":
+        return facts
+    missing = [key for key in ("current_debt", "long_term_debt") if key not in facts]
+    if not missing:
+        return facts
+    lines = filing_text.splitlines()
+    report_date = filing.get("report_date")
+    if not report_date:
+        return facts
+    try:
+        parsed_report_date = date.fromisoformat(report_date)
+        report_date_text = f"{parsed_report_date.strftime('%B')} {parsed_report_date.day}, {parsed_report_date.year}"
+    except ValueError:
+        return facts
+    source_line = next(
+        (
+            index
+            for index, line in enumerate(lines, start=1)
+            if re.search(
+                rf"As of {re.escape(report_date_text)}, there were no outstanding borrowings under the Credit Facility",
+                line,
+                re.I,
+            )
+        ),
+        None,
+    )
+    if source_line is None:
+        return facts
+    period_end = facts.get("period_end", {}).get("end") or filing.get("report_date")
+    for key in missing:
+        facts[key] = {
+            "tag": "NoOutstandingBorrowings",
+            "unit": "USD",
+            "val": 0,
+            "start": "",
+            "end": period_end,
+            "fy": facts.get("total_revenue", {}).get("fy"),
+            "fp": "FY",
+            "form": "10-K",
+            "filed": filing.get("date"),
+            "accn": filing.get("accession"),
+            "source_type": "explicit filing text",
+            "source_document": filename,
+            "source_line": source_line,
+            "source_text": lines[source_line - 1],
+        }
+    return facts
+
+
+def add_earnings_release_facts(
+    facts: dict[str, dict], release_text: str, filing: dict, filename: str, cik: str
+) -> dict[str, dict]:
+    """Save explicitly reported DocuSign quarterly metrics with their 8-K lines."""
+    if cik.lstrip("0") != "1261333" or filing.get("form") != "8-K":
+        return facts
+    lines = release_text.splitlines()
+    revenue_row = next(
+        ((index, line) for index, line in enumerate(lines, start=1)
+         if (match := re.search(
+             r"Revenue was \$([\d,.]+) million, a ([\d.]+)% year-over-year increase.*?approximately ([\d.]+)%",
+             line,
+             re.I,
+         ))),
+        None,
+    )
+    arr_row = next(
+        ((index, line) for index, line in enumerate(lines, start=1)
+         if (match := re.search(
+             r"(?:IAM|Intelligent Agreement Management).*?represented ([\d.]+)% of our total.*?as of ([A-Za-z]+ \d{1,2}, \d{4}), compared to ([\d.]+)% of our total ARR as of ([A-Za-z]+ \d{1,2}, \d{4})",
+             line,
+             re.I,
+         ))),
+        None,
+    )
+    period_row = next(
+        ((index, line) for index, line in enumerate(lines, start=1)
+         if (match := re.search(r"third fiscal quarter ended ([A-Za-z]+ \d{1,2}, \d{4})", line, re.I))),
+        None,
+    )
+    if not (revenue_row and arr_row and period_row):
+        return facts
+    revenue_match = re.search(
+        r"Revenue was \$([\d,.]+) million, a ([\d.]+)% year-over-year increase.*?approximately ([\d.]+)%",
+        revenue_row[1],
+        re.I,
+    )
+    arr_match = re.search(
+        r"(?:IAM|Intelligent Agreement Management).*?represented ([\d.]+)% of our total.*?as of ([A-Za-z]+ \d{1,2}, \d{4}), compared to ([\d.]+)% of our total ARR as of ([A-Za-z]+ \d{1,2}, \d{4})",
+        arr_row[1],
+        re.I,
+    )
+    period_match = re.search(r"third fiscal quarter ended ([A-Za-z]+ \d{1,2}, \d{4})", period_row[1], re.I)
+    if not (revenue_match and arr_match and period_match):
+        return facts
+    quarter_end = datetime.strptime(period_match.group(1), "%B %d, %Y").date().isoformat()
+    metrics = {
+        "q3_revenue": ("Q3RevenueFromEarningsRelease", int(round(float(revenue_match.group(1).replace(",", "")) * 1_000_000)), "USD", revenue_row),
+        "q3_revenue_growth_pct": ("Q3RevenueGrowthPercent", float(revenue_match.group(2)), "percent", revenue_row),
+        "q3_fx_benefit_pct": ("Q3RevenueFXBenefitPercent", float(revenue_match.group(3)), "percent", revenue_row),
+        "iam_arr_share_pct": ("IAMShareOfTotalARRPercent", float(arr_match.group(1)), "percent", arr_row),
+    }
+    for key, (tag, value, unit, source) in metrics.items():
+        facts[key] = {
+            "tag": tag,
+            "unit": unit,
+            "val": value,
+            "start": "",
+            "end": quarter_end,
+            "form": "8-K Exhibit 99.1",
+            "filed": filing.get("date"),
+            "accn": filing.get("accession"),
+            "source_type": "reported earnings release text",
+            "source_document": filename,
+            "source_line": source[0],
+            "source_text": source[1],
+        }
+    facts["iam_arr_share_pct"]["prior_val"] = float(arr_match.group(3))
+    facts["iam_arr_share_pct"]["prior_end"] = datetime.strptime(arr_match.group(4), "%B %d, %Y").date().isoformat()
+    facts["period_end"]["quarter_end"] = quarter_end
+    return facts
+
+
 def fact_line(label: str, fact: dict) -> str:
-    return f"{label}: {fact.get('val')} {fact.get('unit')} | tag={fact.get('tag')} | period={fact.get('start', '')} to {fact.get('end')} | filing={fact.get('accn', '')}"
+    line_source = (
+        f" | source={fact['source_document']} line={fact['source_line']}"
+        if fact.get("source_document") and fact.get("source_line")
+        else ""
+    )
+    return f"{label}: {fact.get('val')} {fact.get('unit')} | tag={fact.get('tag')} | period={fact.get('start', '')} to {fact.get('end')} | filing={fact.get('accn', '')}{line_source}"
 
 
 def print_ratios(facts: dict, price: float | None) -> None:
@@ -347,6 +478,20 @@ def main() -> None:
         if not kf:
             raise RuntimeError("No 10-K found")
         facts = get_facts(cik, ua, kf)
+        facts = add_filing_backed_zero_debt_facts(
+            facts,
+            texts["10-K"],
+            kf,
+            f"10-K_{kf['date']}.txt",
+            cik,
+        )
+        facts = add_earnings_release_facts(
+            facts,
+            texts["release"],
+            filings["earnings_8k"],
+            f"8-K_Ex99.1_{filings['earnings_8k']['date']}.txt",
+            cik,
+        )
         (out / "facts.json").write_text(json.dumps(facts, indent=2), encoding="utf-8")
         for label in ("total_revenue", "operating_income", "net_income", "diluted_eps", "equity", "long_term_debt", "current_debt", "cash_from_operations", "capex", "depreciation", "diluted_shares"):
             if label in facts:

@@ -1,0 +1,121 @@
+{
+  "report": "C:\\Users\\ahnah\\orca\\Aditi_MSF-public-demo\\data\\DOCUSIGN_INC._20261204_105149_317547_Eastern Standard Time\\verified_report.md",
+  "run_dir": "C:\\Users\\ahnah\\orca\\Aditi_MSF-public-demo\\data\\DOCUSIGN_INC._20261204_105149_317547_Eastern Standard Time",
+  "claim_count": 6,
+  "passed": 0,
+  "refused": 6,
+  "marks": [
+    {
+      "id": "C001",
+      "mark": "refused",
+      "claim": "Docusign, Inc. reported strong operational performance for the third fiscal quarter ended October 31, 2026. Key highlights include revenue of $865.48 million, GAAP net income of $110.62 million, and non-GAAP net income of $242.95 million. The company generated $381.57 million in net cash from operating activities and reported a free cash flow of $330.70 million, reflecting robust cash generation capabilities.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C002",
+      "mark": "refused",
+      "claim": "Docusign continues to demonstrate strong market positioning within the digital signature and contract lifecycle management space. The company’s non-GAAP gross margin stood at 82.5%, indicating efficient cost management and pricing power. Revenue growth for the nine months ended October 31, 2026, was 10.06% year-over-year, demonstrating sustained momentum in its core business.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C003",
+      "mark": "refused",
+      "claim": "Insight: The company’s reliance on stock-based compensation as a significant component of its operating expenses indicates a high level of employee incentive alignment but also introduces volatility in operational costs. This is evident from the non-GAAP adjustments in sales and marketing, research and development, and general and administrative expenses (see line 00281, 00291, 00300). Filing: `docusign-10q_20261031`, Line: 00281.",
+      "sources": [
+        {
+          "filename": "unresolved",
+          "lines": [
+            281,
+            291,
+            300
+          ],
+          "valid": false,
+          "excerpts": []
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line is not present in unresolved.",
+        "Cited line is missing or outside unresolved."
+      ]
+    },
+    {
+      "id": "C004",
+      "mark": "refused",
+      "claim": "Despite strong operational metrics, Docusign’s current valuation is considered overpriced. The base-case intrinsic value per share is estimated at $27.65, significantly below the current market price of $76.72, resulting in a negative margin of safety of -177.46%. This valuation discrepancy suggests that the stock is trading well above its intrinsic worth, making it unsuitable for a Buy conviction under value-oriented investment principles.",
+      "sources": [],
+      "facts": [],
+      "checks": [
+        "No saved filing line or XBRL fact supports this claim.",
+        "No filing line or XBRL tag was found in this claim block."
+      ]
+    },
+    {
+      "id": "C005",
+      "mark": "refused",
+      "claim": "Insight: **Annual Revenue Growth Rate (Nine Months Ended October 31, 2026 vs. Nine Months Ended October 31, 2025):** Revenue increased from $1,889,362,000 to $2,079,535,000. Calculation: $$ \\frac{2,079,535 - 1,889,362}{1,889,362} = 10.06\\% $$ *Period*: Nine Months Ended October 31, 2026 *Source*: 10-K filed on March 18, 2026 (accession `0001261333-26-000021`), line 00246.",
+      "sources": [
+        {
+          "filename": "10-K_2026-03-18.txt",
+          "lines": [
+            246
+          ],
+          "valid": true,
+          "excerpts": [
+            {
+              "line": 246,
+              "text": "Digital E-commerce Sales: Our digital channel serves as both an acquisition engine and an efficient self-service platform for all customers. Through our website, mobile applications, and in-product experiences, we enable frictionless 14-day trials and self-service purchases, while increasingly supporting all customers with self-serve renewals, seat expansion, and account management capabilities. This digital-first approach not only drives initial adoption by creating a funnel of new customers who can become candidates for future expansion through our direct sales team or partners, but also significantly reduces our cost to serve customers by deflecting routine transactions from higher-touch channels. This land-and-expand model, where digital channels capture initial adoption and sales teams orchestrate expansion, has proven particularly effective in transforming departmental users into company-wide IAM implementations. For the fiscal year ended January 31, 2026, digital sales accounted for 15% of our total revenue."
+            }
+          ]
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line number exists in 10-K_2026-03-18.txt.",
+        "Ratio definition is missing: prior."
+      ]
+    },
+    {
+      "id": "C006",
+      "mark": "refused",
+      "claim": "Insight: The company's reliance on stock-based compensation as a significant component of its operating expenses indicates a high level of employee incentive alignment but also introduces volatility in operational costs. This is evident from the non-GAAP adjustments in sales and marketing, research and development, and general and administrative expenses (see line 00281). Filing: `docusign-10q_20261031`, Line: 00281.",
+      "sources": [
+        {
+          "filename": "unresolved",
+          "lines": [
+            281
+          ],
+          "valid": false,
+          "excerpts": []
+        }
+      ],
+      "facts": [],
+      "checks": [
+        "The cited line is not present in unresolved.",
+        "Cited line is missing or outside unresolved."
+      ]
+    }
+  ],
+  "verifier_marks": {
+    "mark": "refused",
+    "checks": [
+      "C001 is marked unsupported: Docusign, Inc. reported strong operational performance for the third fiscal quarter ended October 31, 2026. Key highlights include revenue of $865.48 million, GAAP net income of $1",
+      "C002 is marked unsupported: Docusign continues to demonstrate strong market positioning within the digital signature and contract lifecycle management space. The company’s non-GAAP gross margin stood at 82.5%",
+      "C003 is marked unsupported: Insight: The company’s reliance on stock-based compensation as a significant component of its operating expenses indicates a high level of employee incentive alignment but also int",
+      "C004 is marked unsupported: Despite strong operational metrics, Docusign’s current valuation is considered overpriced. The base-case intrinsic value per share is estimated at $27.65, significantly below the c",
+      "C005 is marked unsupported: Insight: **Annual Revenue Growth Rate (Nine Months Ended October 31, 2026 vs. Nine Months Ended October 31, 2025):** Revenue increased from $1,889,362,000 to $2,079,535,000. Calcul",
+      "C006 is marked unsupported: Insight: The company's reliance on stock-based compensation as a significant component of its operating expenses indicates a high level of employee incentive alignment but also int"
+    ]
+  },
+  "overall_status": "refused"
+}

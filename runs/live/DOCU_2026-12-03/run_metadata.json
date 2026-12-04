@@ -1,0 +1,12 @@
+{
+  "ticker": "DOCU",
+  "peers": [],
+  "filed_override": "2026-12-03T16:06:45",
+  "filed_time_eastern": "2026-12-03T16:06:45-05:00",
+  "price": 76.72,
+  "price_date": "2026-12-03",
+  "price_source": "LSEG Data Library: TR.PriceClose",
+  "run_time": "2026-12-04T10:51:50-05:00",
+  "step_output_file": "step_output.txt",
+  "framework": "CrewAI Flow"
+}

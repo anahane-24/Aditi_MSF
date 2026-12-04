@@ -1109,13 +1109,15 @@ def amount_tokens(text: str) -> list[float]:
     global_million = bool(re.search(r"\bmillions?\b", clean, re.I))
     global_billion = bool(re.search(r"\bbillions?\b", clean, re.I))
     vals: list[float] = []
-    for match in re.finditer(r"(?<![A-Za-z])\$?\s*(-?\d[\d,]*(?:\.\d+)?)\s*(billion|million|B|M)?(?=\s|[|,.;)]|$)", clean, re.I):
+    for match in re.finditer(r"(?<![A-Za-z])\$?\s*(-?\d[\d,]*(?:\.\d+)?)\s*(billion|million|percent|B|M|%)?(?=\s|[|,.;)]|$)", clean, re.I):
         raw = float(match.group(1).replace(",", ""))
         unit = (match.group(2) or "").lower()
         if unit in ("billion", "b"):
             raw *= 1_000_000_000
         elif unit in ("million", "m"):
             raw *= 1_000_000
+        elif unit in ("percent", "%"):
+            pass
         elif not unit and global_billion and abs(raw) < 100_000:
             raw *= 1_000_000_000
         elif not unit and global_million and abs(raw) < 100_000:

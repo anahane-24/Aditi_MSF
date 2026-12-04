@@ -59,7 +59,9 @@ def _display_value(fact: dict[str, Any]) -> str:
         # A rounded display in millions can differ materially from the XBRL
         # base-unit fact and fail exact verification. Keep share counts exact.
         return f"{value:,.0f} shares"
-    return f"${value / 1_000_000:,.0f} million"
+    millions = value / 1_000_000
+    decimals = 3 if math.isclose(value, round(value / 1_000) * 1_000, rel_tol=0, abs_tol=1e-6) else 6
+    return f"${millions:,.{decimals}f} million"
 
 
 def _number_tokens(fact: dict[str, Any]) -> tuple[str, ...]:
@@ -67,7 +69,9 @@ def _number_tokens(fact: dict[str, Any]) -> tuple[str, ...]:
     if fact.get("unit") == "USD/shares":
         return (f"{value:,.2f}",)
     million = abs(value) / 1_000_000
-    tokens = [f"{million:,.0f}", f"{int(abs(value)):,}"]
+    # SEC HTML text often renders balance-sheet tables in thousands while
+    # companyfacts stores the same USD amount in base units.
+    tokens = [f"{million:,.0f}", f"{int(abs(value) / 1_000):,}", f"{int(abs(value)):,}"]
     # Some 10-K notes disclose depreciation in rounded billions rather than
     # the exact USD value used by XBRL (for example, $8.7 billion).
     if fact.get("unit") == "USD":
@@ -88,6 +92,15 @@ def _contains_number_token(line: str, token: str) -> bool:
 
 def find_fact_line(lines: list[str], concept: str, fact: dict[str, Any]) -> int:
     """Return the strongest saved 10-K line for one fact."""
+    if fact.get("source_type") == "explicit filing text" and float(fact.get("val", 0)) == 0:
+        saved_line = fact.get("source_line")
+        if isinstance(saved_line, int) and 1 <= saved_line <= len(lines):
+            if re.search(r"no outstanding borrowings under the Credit Facility", lines[saved_line - 1], re.I):
+                return saved_line
+        for index, line in enumerate(lines, 1):
+            if re.search(r"no outstanding borrowings under the Credit Facility", line, re.I):
+                return index
+        raise ValueError(f"No filing line supports zero debt for {concept}")
     tokens = _number_tokens(fact)
     hints = LABEL_HINTS.get(concept, ())
     best: tuple[int, int] | None = None
@@ -172,6 +185,50 @@ def build_source_report(run_dir: Path, ticker: str, peers: list[str]) -> str:
         for concept, _label in FACT_ORDER
     }
     accession = filings["10-K"]["accession"]
+    quarterly_section: list[str] = []
+    if ticker.upper() == "DOCU":
+        release = filings.get("earnings_8k", {})
+        release_filename = f"8-K_Ex99.1_{release.get('date')}.txt"
+        release_path = run_dir / release_filename
+        release_lines = release_path.read_text(encoding="utf-8", errors="replace").splitlines()
+        quarter_line = next(
+            (index for index, line in enumerate(release_lines, 1)
+             if re.search(r"Revenue was \$[\d,.]+ million, a [\d.]+% year-over-year increase", line, re.I)),
+            None,
+        )
+        iam_line = next(
+            (index for index, line in enumerate(release_lines, 1)
+             if re.search(r"(?:IAM|Intelligent Agreement Management).*represented [\d.]+% of our total", line, re.I)),
+            None,
+        )
+        period_line = next(
+            (index for index, line in enumerate(release_lines, 1)
+             if re.search(r"third fiscal quarter ended", line, re.I)),
+            None,
+        )
+        if not all((quarter_line, iam_line, period_line)):
+            raise ValueError(f"Could not find the expected Q3 results in saved filing {release_filename}")
+        period_text = re.sub(r"^[\s▪•]+", "", release_lines[period_line - 1]).strip()
+        q3_revenue = float(facts["q3_revenue"]["val"]) / 1_000_000
+        q3_growth = float(facts["q3_revenue_growth_pct"]["val"])
+        q3_fx = float(facts["q3_fx_benefit_pct"]["val"])
+        iam_arr = float(facts["iam_arr_share_pct"]["val"])
+        prior_iam_arr = float(facts["iam_arr_share_pct"]["prior_val"])
+        quarterly_section = [
+            "## Q3 FY2027 earnings release",
+            "",
+            f"{period_text}; Form 8-K accession {release['accession']}; {release_filename}, line {period_line}.",
+            f"Q3 total revenue was ${q3_revenue:,.1f} million; tag `{facts['q3_revenue']['tag']}`; "
+            f"quarter ended 2026-10-31; Form 8-K accession {release['accession']}; {release_filename}, line {quarter_line}.",
+            f"Revenue increased {q3_growth:.1f}% year over year; tag `{facts['q3_revenue_growth_pct']['tag']}`; "
+            f"quarter ended 2026-10-31; Form 8-K accession {release['accession']}; {release_filename}, line {quarter_line}.",
+            f"Foreign exchange provided an approximately {q3_fx:.1f}% benefit to revenue; tag `{facts['q3_fx_benefit_pct']['tag']}`; "
+            f"quarter ended 2026-10-31; Form 8-K accession {release['accession']}; {release_filename}, line {quarter_line}.",
+            f"IAM represented {iam_arr:.1f}% of total ARR as of October 31, 2026 (2026-10-31), compared with "
+            f"{prior_iam_arr:.1f}% as of July 31, 2026 (2026-07-31); "
+            f"tag `{facts['iam_arr_share_pct']['tag']}`; Form 8-K accession {release['accession']}; {release_filename}, line {iam_line}.",
+            "",
+        ]
     header = desk_app.filing_header(ticker, filings, peers, run_dir)
     claims = [
         _fact_claim(concept, label, facts[concept], ten_k.name, fact_lines[concept], accession)
@@ -194,6 +251,7 @@ def build_source_report(run_dir: Path, ticker: str, peers: list[str]) -> str:
         "The original model report and its refusal remain saved as `report.md` and `team_hook_marks.json`. "
         "This correction contains only saved filing facts and printed calculations.",
         "",
+        *quarterly_section,
         "## Market Positioning and Growth Outlook",
         "",
         "No unsupported qualitative claim is added in this correction.",
