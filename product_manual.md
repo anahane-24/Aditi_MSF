@@ -72,16 +72,20 @@ The course checklist defines **errors** as wrong plus unsupported claims and rec
 
 These counts cover only the eleven fixed core claims. They do not include every other number in each report's Valuation Insights section. The audit file identifies the incomplete scope.
 
-## 5. What the desk told the client and what happened afterward
+## 5. Four-week outcome tracking and hit-rate method
 
 | Ticker | Worksheet screen | Deciding number | Four-week outcome | Hit status |
 |---|---|---:|---|---|
 | CRM | Hold candidate; 0% allocation | 8.28% margin of safety | Not observable yet; report is less than four weeks old | Pending |
 | DOCU | Sell / Avoid; 0% allocation | -177.46% margin of safety | Not observable yet; report is less than four weeks old | Pending |
 
-No four-week outcome is available as of this draft. The reports are too recent. The course page requires a hit-rate table and a base rate but does not define the hit rule, comparison universe, or baseline period. Those choices are not made in this draft. We will not claim a hit rate or base rate until the team defines the method and the outcome period has passed. Four weeks can describe short-run price movement after a report. Four weeks cannot establish long-run investment skill or prove the desk's general accuracy.
+No four-week outcome is available as of this draft. The reports are too recent. This is a tracking table, not a calculated hit rate. The course page requires a hit-rate table and a base rate but does not define the hit rule, comparison universe, or baseline period. Those choices are not approved in this draft. We will not claim a hit rate or base rate until the team defines the method and the outcome period has passed. Four weeks can describe short-run price movement after a report. Four weeks cannot establish long-run investment skill or prove the desk's general accuracy.
 
 **Base rate:** Not available yet. The team needs to name the baseline population, return window, and success condition before calculating it. The course page does not state those definitions.
+
+**Proposed method for team and instructor review:** define a hit only after the four-week observation window. Use the report timestamp close as the start price and the close four weeks later as the end price; include distributions if reliable data is available. Compare the signed return with the direction of the report's stated decision. A neutral `Hold candidate` with 0% allocation is not a directional forecast, so mark it unscored unless the team writes a decision rule before applying it. Define the base rate as the share of the same eligible report universe with positive four-week total return over the same observation period. Do not calculate a rate until the team approves the rule, names the universe and has enough completed observations. This is a proposed method, not a course-prescribed definition.
+
+**Question for the instructor:** Does the required hit-rate base rate need a specific course-defined outcome rule or comparison universe? Our reading does not identify those definitions.
 
 ## 6. Decision log and joins
 
