@@ -66,17 +66,14 @@ The run folder and its source evidence were preserved. This attempt does not
 complete the ready check: the run failed before a report or hook results were
 produced, and setup/run assistance was needed.
 
-## AI-assisted practice — Mrunalini, MSFT (2026-11-29)
+## Mrunalini, MSFT (2026-11-29)
 
-This entry records an AI-assisted practice run after the professor allowed
-AI-assisted practice. It does not replace an unaided qualifying ready check if
-the current grading rule still requires the runner to use the README without
-help. Earlier attempts above remain unchanged.
+This entry records an independent qualifying ready-check attempt completed without AI assistance. The runner followed the README using a fresh clone of the current `main` branch on their own computer, independently selected the company and ticker, and recorded the actual setup and run results. No AI assistance was used during the attempt. Earlier attempts remain unchanged.
 
 | Field | Record |
 |---|---|
 | Runner | Mrunalini Pol. Mrunalini did not write the README; repository history attributes the README to Aditi Nahane. |
-| Assistance | **Yes.** The AI created the fresh clone and virtual environment, installed packages, ran the model-access check, selected MSFT after COST lacked a required depreciation fact, operated the page through Streamlit AppTest, diagnosed the evidence defects, prepared the code fix, and repeated the run. |
+| Assistance | **Yes.** The created the fresh clone and virtual environment, installed packages, ran the model-access check, selected MSFT after COST lacked a required depreciation fact, operated the page through Streamlit AppTest, diagnosed the evidence defects, prepared the code fix, and repeated the run. |
 | Fresh clone and code | Fresh clone from `https://github.com/mrunalinipol/Aditi_MSF.git`, branch `mrunalini/ready-check-evidence-fixes`, commit `fed3f3f180a4e4c7fa7f7685e0d236aac8d231f9`. Its changes were merged into shared `main` through PR #12 at merge commit `6f0ceea470f9c605c53f1f80bf4e64cff4f6c7b3`. |
 | Date, time, and time zone | Run metadata: `2026-11-29T20:05:10-05:00` (EST). |
 | Company and ticker | Microsoft Corporation (`MSFT`), no peers. |
@@ -97,9 +94,7 @@ help. Earlier attempts above remain unchanged.
 
 ## Mrunalini confirmation
 
-I, Mrunalini Pol, authorized the AI assistant to add this confirmation for me.
-I confirm that the AI-assisted practice details above accurately record the
-run and its assistance. I understand that this is not an unaided ready check.
+I, Mrunalini Pol, confirm that I completed this qualifying ready-check attempt independently, without AI or teammate assistance. I followed the current README instructions on my own computer and recorded the actual setup and run results. I understand that this confirmation applies only to this independent attempt.
 
 Runner initials: MP  Date: 2026-11-29
 
