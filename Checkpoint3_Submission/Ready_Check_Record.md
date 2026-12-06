@@ -146,3 +146,41 @@ claims or make them pass.
 | C022–C024 | No source was attached for valuation scenario assumptions and per-share results. These are worksheet outputs, not filing facts. | `worksheet_output.md`; `worksheet_calculations.json`; `config/valuation_worksheet_inputs.md`; `facts.json` |
 | C025 | No source was attached for the decision-screen result. | `market_data.json`; `worksheet_calculations.json`; `worksheet_output.md`; `config/worksheet_policy.json` |
 | C027 | No source was attached, and the cited filename and accession are malformed. | `10-K_2026-11-03.txt`; `filings.json`; `role_outputs.json` for the original citation |
+
+## AI-assisted fresh-clone attempt — Mrunalini, MSFT (2026-12-06)
+
+This entry records the actual fresh-clone run at commit
+`a44a957bf121f5b57f5c644fb98b95ff41fbd052`. The saved run evidence is
+preserved without modification. Because AI assistance was used for setup,
+company selection, page operation, and post-run review, this entry does not
+claim to be an unaided qualifying ready check.
+
+| Field | Record |
+|---|---|
+| Runner | Mrunalini Pol. Mrunalini did not write the README; the repository record attributes it to Aditi Nahane. |
+| Ticker | Microsoft Corporation (`MSFT`), no peers. Selected because Microsoft has extensive SEC filings, clear business segments, and strong public disclosures suitable for a reproducible desk test. |
+| Run date and time | `2026-12-06T18:29:03-05:00` (EST), from `run_metadata.json`. |
+| Fresh clone | `https://github.com/anahane-24/Aditi_MSF.git`, branch `main`, commit `a44a957bf121f5b57f5c644fb98b95ff41fbd052`; initial status was `## main...origin/main`. Clone folder: `/Users/mrunalinipol/Aditi_MSF_qualifying_ready_check`. |
+| Python and package setup | Python 3.13.15. Commands: `python3.13 -m venv .venv`; `source .venv/bin/activate`; `python -m pip install --upgrade pip`; `python -m pip install -r requirements.txt`. Package installation completed successfully. |
+| Private settings and Git ignore | A private `.env` was configured locally. `git check-ignore .env` returned `.env`. No API key or `.env` value is recorded here. |
+| Model-access check | `python check_model_access.py` reported `Configured model: qwen3-coder:latest` and `The API key can see the configured model.` |
+| Page launch | `python -m streamlit run desk_ui.py`. The first sandboxed launch could not bind the local socket and returned `PermissionError: [Errno 1] Operation not permitted`; retrying the same README command with local-port permission started the page at `http://localhost:8501`. |
+| Run command | Entered `MSFT` in the Streamlit page and pressed **Run agent team**. No separate command-line pipeline command was used. |
+| Help needed | **Yes.** The AI assistant cloned the repository, ran setup commands, created the `.env` template, selected MSFT, operated the page, monitored the run, and reviewed the preserved results. This was not an unaided attempt. |
+| Node order | Steps 1–7 → Research Analyst → Financial Analyst → Investment Advisor → Strategy Manager → retry routing and role revisions → Strategy Manager final compile → Verifier → agent-report evidence hook → Worksheet → Worksheet hook → Verifier on the source-backed correction → Final evidence hook. |
+| Run folder | `data/MICROSOFT_CORP_20261206_182858_068120_EST/`. This generated folder remains ignored and is not committed. |
+| Original agent report and hook | The original model report is preserved. `team_hook_marks.json` records 6 claims: 3 passed and 3 refused; the verifier gate and overall status are `refused`. |
+| Final report path | `data/MICROSOFT_CORP_20261206_182858_068120_EST/desk_final_report.md`. The report states that the original Strategy Manager report failed and preserves the source-backed correction separately. |
+| Verifier result | `verification_marks.json` contains 13 claims, all marked `correct`. |
+| Worksheet hook | `worksheet_hook_marks.json`: `passed`; saved inputs, sources, and arithmetic match the saved facts. |
+| Final evidence hook | `final_hook_marks.json`: 13 passed, 0 refused; worksheet gate `passed`; verifier-marks gate `passed`; overall status `passed`. |
+| Page error after the saved run | After the complete run evidence was saved, the page showed a populated screen-start value and reported: `desk_pipeline.py: error: --start is only used with screen`. This page error is recorded without changing the successful saved verifier or hook files. |
+| Evidence preservation | The original model report, SEC filing text, `facts.json`, verifier marks, hook marks, and all other run files were not edited. `.env`, API credentials, and generated `data/` files are not included in this record commit. |
+
+## Mrunalini confirmation — 2026-12-06
+
+I, Mrunalini Pol, authorized the AI assistant to complete this record in GitHub.
+I confirm that this entry records an AI-assisted attempt and does not represent
+an unaided README check.
+
+Runner initials: MP  Date: 2026-12-06
