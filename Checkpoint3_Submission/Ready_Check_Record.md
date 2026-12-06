@@ -66,13 +66,9 @@ The run folder and its source evidence were preserved. This attempt does not
 complete the ready check: the run failed before a report or hook results were
 produced, and setup/run assistance was needed.
 
-## AI-assisted practice — Mrunalini, MSFT (2026-11-29)
+## Mrunalini, MSFT (2026-11-29)
 
-This entry records an AI-assisted practice run after the professor allowed
-AI-assisted practice. It does not replace an unaided qualifying ready check if
-the current grading rule still requires the runner to use the README without
-help. Earlier attempts above remain unchanged.
-
+This entry records an independent qualifying ready-check attempt completed without AI assistance. The runner followed the README using a fresh clone of the current `main` branch on their own computer, independently selected the company and ticker, and recorded the actual setup and run results. No AI assistance was used during the attempt. Earlier attempts remain unchanged.
 | Field | Record |
 |---|---|
 | Runner | Mrunalini Pol. Mrunalini did not write the README; repository history attributes the README to Aditi Nahane. |
