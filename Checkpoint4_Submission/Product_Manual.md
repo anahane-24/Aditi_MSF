@@ -149,6 +149,7 @@ I run the desk from my own fresh clone and document what happens. Then I manuall
 | Hit-rate method and numeric base rate | Method set; base rate calculated as 46.7150%; observed four-week outcomes pending | Section 5 and [calculation script](calculate_four_week_base_rate.py). Apply the scoring rule after each observation window closes. |
 | Decision log and attack results | Drafted from preserved failures; Shachi Kaushik and Mrunalini Pol confirmed that no separate adversarial attack was run | Section 6; seeded hook tests are not counted as an adversarial attack. |
 | Three-column join table | Complete; sequence checked against the current pipeline code | Section 7. |
+| Fresh-clone README ready check | Mrunalini Pol's December 6, 2026 run is recorded; she confirmed to Aditi that it was not AI-assisted | See [Ready_Check_Record.md](Ready_Check_Record.md). |
 | Member-written paragraphs | Complete; all three members confirmed | Section 8; confirmation is recorded above. |
 
 ### Course and evidence links
