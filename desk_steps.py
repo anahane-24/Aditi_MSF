@@ -387,7 +387,14 @@ def fact_line(label: str, fact: dict) -> str:
 
 def print_ratios(facts: dict, price: float | None) -> None:
     def val(key: str) -> float:
-        return float(facts[key]["val"])
+        fact = facts.get(key)
+        if not isinstance(fact, dict) or fact.get("val") is None:
+            candidates = TAG_CANDIDATES.get(key, [])
+            detail = f" Candidate XBRL tags: {', '.join(candidates)}." if candidates else ""
+            raise ValueError(
+                f"Required XBRL fact '{key}' is missing for the selected fiscal year.{detail}"
+            )
+        return float(fact["val"])
     revenue, op = val("total_revenue"), val("operating_income")
     net, eps, equity = val("net_income"), val("diluted_eps"), val("equity")
     pri = float(facts["equity"].get("prior_val", 0) or 0)
@@ -401,7 +408,11 @@ def print_ratios(facts: dict, price: float | None) -> None:
     print(f"Operating margin: {op} / {revenue} = {op/revenue:.4%}")
     print(f"Return on average equity: {net} / (({equity} + {pri}) / 2) = {net/avg_equity:.4%}" if avg_equity else "Return on average equity: unavailable")
     print(f"Debt to equity (current + noncurrent long-term debt): {debt_now} / {equity} = {debt_now/equity:.4%}" if equity else "Debt to equity: unavailable")
-    print(f"Free cash flow: {cash} - {capex} = {cash-capex}")
+    print(
+        "Desk-calculated free cash flow "
+        "(cash from operations minus gross property-and-equipment purchases; "
+        f"not net of asset-sale proceeds or incentives): {cash} - {capex} = {cash-capex}"
+    )
     if price is not None:
         print(f"P/E: price {price} / diluted EPS {eps} = {price/eps:.4f}" if eps else "P/E: unavailable")
 
