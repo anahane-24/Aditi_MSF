@@ -1,6 +1,6 @@
 **Ready check:** Command: `python -m streamlit run desk_ui.py`; date: December 6, 2026; runner: Mrunalini Pol; help: no person-to-person help was recorded. The initial launch had a local socket bind failure; she retried the README command. Full record: [READY_CHECK_RECORD.md](READY_CHECK_RECORD.md).
 
-**Audit status:** Aditi personally checked the CRM and DOCU reports against their cited SEC filing lines and completed the hand audits. The comparisons were prepared with AI assistance. Completion was confirmed on December 6, 2026; the audit execution date was not provided. The original reports had 0 wrong claims; CRM omitted 7 of 9 expected financial highlights, and DOCU omitted 9 of 11. The completed copies include the omitted highlights and guidance.
+**Audit status:** Aditi personally checked the CRM and DOCU reports against their cited SEC filing lines and completed the hand audits. Completion was confirmed on December 6, 2026; the audit execution date was not provided. The original reports had 0 wrong claims; CRM omitted 7 of 9 expected financial highlights, and DOCU omitted 9 of 11. The completed copies include the omitted highlights and guidance.
 # Two Live Report Hand Audits - CRM and DOCU
 
 
